@@ -23,6 +23,11 @@ const AGENT_LINKS = [
   '</emoji/api-docs>; rel="service-doc"; type="text/html"',
 ].join(", ");
 
+const NOINDEX = [
+  "/api/emoji-search", "/api/emoji-pack/:name", "/api/emoji-facets", "/api/emoji-openapi.json", "/api/mcp",
+  "/emoji-library.ndjson.gz", "/studio/demo.html",
+];
+
 const nextConfig: NextConfig = {
   async headers() {
     return [
@@ -31,7 +36,8 @@ const nextConfig: NextConfig = {
       // the page render writes its own Link header (font preloads) over one set there.
       { source: "/", headers: [{ key: "Link", value: AGENT_LINKS }] },
       ...["/emoji", "/emoji/:path*"].map((source) => ({ source, headers: [{ key: "Content-Security-Policy", value: EMOJI_CSP }] })),
-      ...["/api/emoji-search", "/api/emoji-pack/:name"].map((source) => ({ source, headers: [{ key: "X-Robots-Tag", value: "noindex" }] })),
+      // Crawlable, but not search results: JSON APIs, the data export and the Studio demo frame (shown inside /studio).
+      ...NOINDEX.map((source) => ({ source, headers: [{ key: "X-Robots-Tag", value: "noindex" }] })),
     ];
   },
   // The site moved to SITE_ORIGIN. Pages on the old vercel.app address redirect for good; /api/* stays

@@ -9,6 +9,7 @@ import { PackDetails } from "@/components/emoji/pack-details";
 import { SimilarPacks } from "@/components/emoji/similar-packs";
 import { PackSheet } from "@/components/emoji/pack-sheet";
 import { toCardEmoji } from "@/lib/emoji-card";
+import { catalogPacks } from "@/lib/emoji-facets";
 import { getSimilarPackCards } from "@/lib/emoji-recommendations";
 import { getLibraryPack } from "@/lib/emoji-library";
 import { EMOJI_API_DOCS_PATH, EMOJI_GUIDE_PATH, emojiPackPath } from "@/lib/emoji-links";
@@ -22,12 +23,28 @@ export function generateStaticParams() {
   return [{ name: "_" }];
 }
 
+let sharedTitles: Set<string> | undefined;
+
+function titlesOfSeveralPacks(): Set<string> {
+  const seen = new Set<string>();
+  const shared = new Set<string>();
+  for (const { title } of catalogPacks()) {
+    const key = title?.toLowerCase();
+    if (!key) continue;
+    if (seen.has(key)) shared.add(key);
+    seen.add(key);
+  }
+  return shared;
+}
+
 export async function generateMetadata({ params }: PageProps<"/emoji/[name]">): Promise<Metadata> {
   const { name } = await params;
   const data = await getLibraryPack(name);
   if (!data) return { title: "Emoji pack not found | Telegram Emoji Library", alternates: { canonical: null }, robots: { index: false } };
   const { pack } = data;
-  const title = `${pack.title} | Telegram Emoji Pack`;
+  // A few authors give two packs the same title; the pack's link name keeps each page's title its own.
+  const shared = (sharedTitles ??= titlesOfSeveralPacks()).has(pack.title.toLowerCase());
+  const title = `${pack.title}${shared ? ` (${pack.name})` : ""} | Telegram Emoji Pack`;
   const format = new Intl.ListFormat("en", { type: "conjunction" }).format(pack.formats);
   const what = packAbout(pack.name)?.what;
   const description = what
