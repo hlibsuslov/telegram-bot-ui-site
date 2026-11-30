@@ -19,6 +19,8 @@ export function GET() {
   return new Response(frame, {
     headers: {
       "Content-Type": "text/html; charset=utf-8",
+      // An empty frame Studio fills with a widget: crawlable, never a search result.
+      "X-Robots-Tag": "noindex",
       "Content-Security-Policy": "sandbox allow-scripts; default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; form-action 'none'; base-uri 'none'; frame-ancestors 'self'",
     },
   });

@@ -47,5 +47,8 @@ export function GET() {
     `- [llms.txt](${o}/llms.txt) and [llms-full.txt](${o}/llms-full.txt): everything in one file`,
     "",
   ].join("\n");
-  return new Response(body, { headers: { "Content-Type": "text/markdown; charset=utf-8", "Cache-Control": "public, max-age=3600", Vary: "Accept" } });
+  // The same page as "/": search engines index the HTML one (RFC 6596 canonical in a header).
+  return new Response(body, {
+    headers: { "Content-Type": "text/markdown; charset=utf-8", "Cache-Control": "public, max-age=3600", Vary: "Accept", Link: `<${o}/>; rel="canonical"` },
+  });
 }
