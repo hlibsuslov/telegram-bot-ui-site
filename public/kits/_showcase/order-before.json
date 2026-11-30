@@ -1,0 +1,64 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Before: the order as text",
+ "kind": "status",
+ "kit": "ui",
+ "about": "The order screen as many bots send it: status emoji, a percentage, a bold total, a rating and settings written as words.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Order 4821",
+   "bold": true
+  },
+  {
+   "type": "text",
+   "text": "✅ Paid — today, 09:12"
+  },
+  {
+   "type": "text",
+   "text": "⏳ On the way — courier by 18:00",
+   "gap": false
+  },
+  {
+   "type": "text",
+   "text": "62% of the way delivered"
+  },
+  {
+   "type": "text",
+   "text": "Total: $49.90",
+   "bold": true
+  },
+  {
+   "type": "text",
+   "text": "Shop rating: 4.7 of 5",
+   "gap": false
+  },
+  {
+   "type": "text",
+   "text": "Delivery notifications: on"
+  },
+  {
+   "type": "text",
+   "text": "Courier call: off",
+   "gap": false
+  },
+  {
+   "type": "text",
+   "text": "📦 Parcel"
+  },
+  {
+   "type": "text",
+   "text": "handed over for delivery",
+   "gap": false
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "id": "track",
+    "label": "Track",
+    "url": "https://example.com/track/4821"
+   }
+  ]
+ ]
+}

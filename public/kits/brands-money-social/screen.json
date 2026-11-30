@@ -1,0 +1,79 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Find us",
+ "kind": "menu",
+ "kit": "brands-money-social",
+ "about": "Where a community lives, with audience bars on one scale; each row is also a url button below.",
+ "blocks": [
+  {
+   "type": "item",
+   "icon": "telegram",
+   "title": "Channel",
+   "bar": {
+    "kit": "ui",
+    "style": "value",
+    "color": "blue",
+    "value": 48,
+    "max": 48,
+    "width": 6
+   },
+   "subtitle": "48K"
+  },
+  {
+   "type": "item",
+   "icon": "youtube",
+   "title": "YouTube",
+   "bar": {
+    "kit": "ui",
+    "style": "value",
+    "color": "blue",
+    "value": 31,
+    "max": 48,
+    "width": 6
+   },
+   "subtitle": "31K"
+  },
+  {
+   "type": "item",
+   "icon": "tiktok",
+   "title": "TikTok",
+   "bar": {
+    "kit": "ui",
+    "style": "value",
+    "color": "blue",
+    "value": 12,
+    "max": 48,
+    "width": 6
+   },
+   "subtitle": "12K"
+  },
+  {
+   "type": "item",
+   "icon": "discord",
+   "title": "Discord",
+   "bar": {
+    "kit": "ui",
+    "style": "value",
+    "color": "blue",
+    "value": 4,
+    "max": 48,
+    "width": 6
+   },
+   "subtitle": "4K"
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "Channel",
+    "id": "tg",
+    "url": "https://t.me/example"
+   },
+   {
+    "label": "YouTube",
+    "id": "yt",
+    "url": "https://youtube.com/@example"
+   }
+  ]
+ ]
+}

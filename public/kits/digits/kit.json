@@ -1,0 +1,989 @@
+{
+  "schema": "tg-emoji-kit/v1",
+  "title": "Big digits via @hlixli",
+  "seam": 0.11,
+  "preset": "digits",
+  "picker_columns": 8,
+  "library": {
+    "name": "builtin",
+    "title": "Built-in (this skill)",
+    "license": "MIT"
+  },
+  "plates": {
+    "black": {
+      "fill": "#0F172A",
+      "glyph": "#FFFFFF",
+      "ring": "#62748E"
+    }
+  },
+  "made": "2026-11-30",
+  "made_by": "telegram-bot-ui emoji_kit.py",
+  "sets": [
+    {
+      "key": "s1",
+      "adaptive": false,
+      "title": "Big digits via @hlixli",
+      "tiles": [
+        {
+          "file": "tiles/s1/000.png",
+          "emoji": "0️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/001.png",
+          "emoji": "1️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/002.png",
+          "emoji": "2️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/003.png",
+          "emoji": "3️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/004.png",
+          "emoji": "4️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/005.png",
+          "emoji": "5️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/006.png",
+          "emoji": "6️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/007.png",
+          "emoji": "7️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/008.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/009.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/010.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/011.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/012.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/013.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/014.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/015.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/016.png",
+          "emoji": "8️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/017.png",
+          "emoji": "9️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/018.png",
+          "emoji": "➕",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/019.png",
+          "emoji": "➖",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/020.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/021.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/022.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/023.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/024.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/025.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/026.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/027.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/028.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/029.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/030.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/031.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/032.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/033.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/034.png",
+          "emoji": "0️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/035.png",
+          "emoji": "1️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/036.png",
+          "emoji": "2️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/037.png",
+          "emoji": "3️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/038.png",
+          "emoji": "4️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/039.png",
+          "emoji": "5️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/040.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/041.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/042.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/043.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/044.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/045.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/046.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/047.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/048.png",
+          "emoji": "6️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/049.png",
+          "emoji": "7️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/050.png",
+          "emoji": "8️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/051.png",
+          "emoji": "9️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/052.png",
+          "emoji": "➕",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/053.png",
+          "emoji": "➖",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/054.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/055.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/056.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/057.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/058.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/059.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/060.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/061.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/062.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/063.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/064.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/065.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/066.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/067.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/068.png",
+          "emoji": "0️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/069.png",
+          "emoji": "1️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/070.png",
+          "emoji": "2️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/071.png",
+          "emoji": "3️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/072.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/073.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/074.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/075.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/076.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/077.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/078.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/079.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/080.png",
+          "emoji": "4️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/081.png",
+          "emoji": "5️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/082.png",
+          "emoji": "6️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/083.png",
+          "emoji": "7️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/084.png",
+          "emoji": "8️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/085.png",
+          "emoji": "9️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/086.png",
+          "emoji": "➕",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/087.png",
+          "emoji": "➖",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/088.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/089.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/090.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/091.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/092.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/093.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/094.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/095.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/096.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/097.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/098.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/099.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/100.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/101.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/102.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/103.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/104.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/105.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/106.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/107.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/108.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/109.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/110.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/111.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/112.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/113.png",
+          "emoji": "▫️",
+          "format": "static"
+        }
+      ],
+      "parts": [
+        {
+          "name": "digits/black",
+          "kind": "digits",
+          "style": "digits",
+          "color": "black",
+          "pieces": {
+            "0.t": 0,
+            "0.b": 8,
+            "1.t": 1,
+            "1.b": 9,
+            "2.t": 2,
+            "2.b": 10,
+            "3.t": 3,
+            "3.b": 11,
+            "4.t": 4,
+            "4.b": 12,
+            "5.t": 5,
+            "5.b": 13,
+            "6.t": 6,
+            "6.b": 14,
+            "7.t": 7,
+            "7.b": 15,
+            "8.t": 16,
+            "8.b": 24,
+            "9.t": 17,
+            "9.b": 25,
+            "plus.t": 18,
+            "plus.b": 26,
+            "minus.t": 19,
+            "minus.b": 27,
+            "percent.t": 20,
+            "percent.b": 28,
+            "dot.t": 21,
+            "dot.b": 29,
+            "comma.t": 22,
+            "comma.b": 30,
+            "colon.t": 23,
+            "colon.b": 31,
+            "dollar.t": 32,
+            "dollar.b": 40,
+            "euro.t": 33,
+            "euro.b": 41,
+            "rouble.t": 102,
+            "rouble.b": 103
+          },
+          "set": "s1"
+        },
+        {
+          "name": "digits/white",
+          "kind": "digits",
+          "style": "digits",
+          "color": "white",
+          "pieces": {
+            "0.t": 34,
+            "0.b": 42,
+            "1.t": 35,
+            "1.b": 43,
+            "2.t": 36,
+            "2.b": 44,
+            "3.t": 37,
+            "3.b": 45,
+            "4.t": 38,
+            "4.b": 46,
+            "5.t": 39,
+            "5.b": 47,
+            "6.t": 48,
+            "6.b": 56,
+            "7.t": 49,
+            "7.b": 57,
+            "8.t": 50,
+            "8.b": 58,
+            "9.t": 51,
+            "9.b": 59,
+            "plus.t": 52,
+            "plus.b": 60,
+            "minus.t": 53,
+            "minus.b": 61,
+            "percent.t": 54,
+            "percent.b": 62,
+            "dot.t": 55,
+            "dot.b": 63,
+            "comma.t": 64,
+            "comma.b": 72,
+            "colon.t": 65,
+            "colon.b": 73,
+            "dollar.t": 66,
+            "dollar.b": 74,
+            "euro.t": 67,
+            "euro.b": 75,
+            "rouble.t": 110,
+            "rouble.b": 111
+          },
+          "set": "s1"
+        },
+        {
+          "name": "digits/blue",
+          "kind": "digits",
+          "style": "digits",
+          "color": "blue",
+          "pieces": {
+            "0.t": 68,
+            "0.b": 76,
+            "1.t": 69,
+            "1.b": 77,
+            "2.t": 70,
+            "2.b": 78,
+            "3.t": 71,
+            "3.b": 79,
+            "4.t": 80,
+            "4.b": 88,
+            "5.t": 81,
+            "5.b": 89,
+            "6.t": 82,
+            "6.b": 90,
+            "7.t": 83,
+            "7.b": 91,
+            "8.t": 84,
+            "8.b": 92,
+            "9.t": 85,
+            "9.b": 93,
+            "plus.t": 86,
+            "plus.b": 94,
+            "minus.t": 87,
+            "minus.b": 95,
+            "percent.t": 96,
+            "percent.b": 104,
+            "dot.t": 97,
+            "dot.b": 105,
+            "comma.t": 98,
+            "comma.b": 106,
+            "colon.t": 99,
+            "colon.b": 107,
+            "dollar.t": 100,
+            "dollar.b": 108,
+            "euro.t": 101,
+            "euro.b": 109,
+            "rouble.t": 112,
+            "rouble.b": 113
+          },
+          "set": "s1"
+        }
+      ]
+    },
+    {
+      "key": "s2",
+      "adaptive": true,
+      "title": "Big digits via @hlixli · text colour",
+      "tiles": [
+        {
+          "file": "tiles/s2/000.png",
+          "emoji": "0️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/001.png",
+          "emoji": "1️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/002.png",
+          "emoji": "2️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/003.png",
+          "emoji": "3️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/004.png",
+          "emoji": "4️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/005.png",
+          "emoji": "5️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/006.png",
+          "emoji": "6️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/007.png",
+          "emoji": "7️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/008.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/009.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/010.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/011.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/012.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/013.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/014.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/015.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/016.png",
+          "emoji": "8️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/017.png",
+          "emoji": "9️⃣",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/018.png",
+          "emoji": "➕",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/019.png",
+          "emoji": "➖",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/020.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/021.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/022.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/023.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/024.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/025.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/026.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/027.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/028.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/029.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/030.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/031.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/032.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/033.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/034.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/035.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/036.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/037.png",
+          "emoji": "▫️",
+          "format": "static"
+        }
+      ],
+      "parts": [
+        {
+          "name": "digits/none",
+          "kind": "digits",
+          "style": "digits",
+          "color": "none",
+          "pieces": {
+            "0.t": 0,
+            "0.b": 8,
+            "1.t": 1,
+            "1.b": 9,
+            "2.t": 2,
+            "2.b": 10,
+            "3.t": 3,
+            "3.b": 11,
+            "4.t": 4,
+            "4.b": 12,
+            "5.t": 5,
+            "5.b": 13,
+            "6.t": 6,
+            "6.b": 14,
+            "7.t": 7,
+            "7.b": 15,
+            "8.t": 16,
+            "8.b": 24,
+            "9.t": 17,
+            "9.b": 25,
+            "plus.t": 18,
+            "plus.b": 26,
+            "minus.t": 19,
+            "minus.b": 27,
+            "percent.t": 20,
+            "percent.b": 28,
+            "dot.t": 21,
+            "dot.b": 29,
+            "comma.t": 22,
+            "comma.b": 30,
+            "colon.t": 23,
+            "colon.b": 31,
+            "dollar.t": 32,
+            "dollar.b": 34,
+            "euro.t": 33,
+            "euro.b": 35,
+            "rouble.t": 36,
+            "rouble.b": 37
+          },
+          "set": "s2"
+        }
+      ]
+    }
+  ]
+}

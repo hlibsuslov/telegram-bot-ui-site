@@ -1,0 +1,65 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Poll results",
+ "kind": "result",
+ "kit": "ui",
+ "about": "Results as value bars on one scale, the winner first and bold.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Which screen should we build next? 1 240 votes",
+   "bold": true
+  },
+  {
+   "type": "item",
+   "icon": "chart-bar",
+   "plate": "black",
+   "title": "Sales dashboard",
+   "bar": {
+    "style": "value",
+    "color": "blue",
+    "value": 46,
+    "max": 46,
+    "width": 6
+   },
+   "subtitle": "46%",
+   "bold": true
+  },
+  {
+   "type": "item",
+   "icon": "chat",
+   "plate": "white",
+   "title": "Support chat",
+   "bar": {
+    "style": "value",
+    "color": "adaptive",
+    "value": 31,
+    "max": 46,
+    "width": 6
+   },
+   "subtitle": "31%"
+  },
+  {
+   "type": "item",
+   "icon": "cart",
+   "plate": "white",
+   "title": "Cart",
+   "bar": {
+    "style": "value",
+    "color": "adaptive",
+    "value": 23,
+    "max": 46,
+    "width": 6
+   },
+   "subtitle": "23%"
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "Share the results",
+    "id": "share"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Level 7: 660 XP to level 8",
+ "kind": "result",
+ "kit": "ui",
+ "about": "A game profile: an XP progress bar, a live heart for the streak, text-colour bars for the other stats.",
+ "blocks": [
+  {
+   "type": "bar",
+   "style": "progress",
+   "color": "blue",
+   "value": 0.78,
+   "width": 8,
+   "label": "2 340 / 3 000 XP"
+  },
+  {
+   "type": "item",
+   "icon": "heart-beat",
+   "title": "A 12-day streak",
+   "subtitle": "keep it going",
+   "kit": "live"
+  },
+  {
+   "type": "item",
+   "icon": "sparkles",
+   "plate": "black",
+   "title": "Accuracy",
+   "bar": {
+    "style": "value",
+    "color": "adaptive",
+    "value": 87,
+    "max": 100,
+    "width": 5
+   },
+   "subtitle": "87%"
+  },
+  {
+   "type": "item",
+   "icon": "clock",
+   "plate": "black",
+   "title": "Time played",
+   "bar": {
+    "style": "value",
+    "color": "adaptive",
+    "value": 31,
+    "max": 100,
+    "width": 5
+   },
+   "subtitle": "31 h"
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "Play",
+    "id": "play",
+    "style": "primary"
+   },
+   {
+    "label": "Leaderboard",
+    "id": "top"
+   }
+  ]
+ ]
+}
