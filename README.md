@@ -17,8 +17,22 @@ npm run lint && npm run build
 Node 22.15 or newer (`module.registerHooks`). The tagger's checks are `py -3 scripts/emoji_taxonomy.py check --gate`
 and `py -3 -m unittest scripts/test_emoji_taxonomy.py`.
 
-The API's per-client rate limits key on `x-real-ip` / `x-forwarded-for`. On Vercel the edge sets these; behind any
-other host, put the app behind a proxy that overwrites them, or a caller can choose its own bucket.
+## Hosting
+
+The site runs on our own server as a Docker container (`Dockerfile`, `docker-compose.yml`): a Next.js standalone
+server on `127.0.0.1:3020`, behind Caddy at `telegram-bot-ui.hlixli.com`. A systemd timer on the server
+(`telegram-bot-ui-site-autodeploy.timer`) checks `origin/main` every two minutes and hands a new commit to the server's
+deploy engine: it builds the image, probes the new container and rolls back to the previous image if a probe fails.
+No GitHub Actions runner is involved, because the repository is public: code from a pull request never runs on the
+server, only what is merged into `main`.
+Secrets live in `.env` next to the clone on the server (see `.env.example`); `EMOJI_RESOLVER_BOT_TOKEN` also reaches
+`next build` as a BuildKit secret, so the emoji library is prerendered with data. Logs: `docker logs telegram-bot-ui-site`.
+
+The API's per-client rate limits key on `x-real-ip` / `x-forwarded-for`. Caddy overwrites both with the client's
+address (`header_up X-Real-IP {remote_host}`); behind any other proxy do the same, or a caller can choose its own bucket.
+
+The old `telegram-bot-ui-site.vercel.app` address stays on Vercel only for bot-ui Studio installs that call its `/api/*`;
+its pages redirect here (`next.config.ts`).
 
 ## Content
 
@@ -27,7 +41,7 @@ other host, put the app behind a proxy that overwrites them, or a caller can cho
 - Demo video: web copies in `public/video/` (58 s, 1280x720 H.264 MP4 with faststart and VP9 WebM, ~4.4 MB and ~3.5 MB; v2 with real bot-ui Studio footage), wired up in `DEMO_VIDEO` in `src/content/site.ts`. It loads only when played, autoplays muted while in view and never autoplays with reduced motion.
 - Studio: `/studio` embeds the offline build of the Pulloa project in `demo/bot-ui/`. Build the public-demo client with `npm run build:artifact` in its `studio/web` folder, then run `python scripts/build_demo.py --studio /path/to/studio` here. Refresh the lossless screenshots in `public/studio/` from that build when the UI changes: map at 1440×700 and 390×420, simulator checkout at 500×620, Start screen editor at 760×620.
 - The GitHub star count is fetched at build time and refreshed hourly.
-- `NEXT_PUBLIC_SITE_URL` overrides the canonical origin. Production defaults to `https://telegram-bot-ui.hlixli.com`, and Vercel previews use their own origin.
+- `NEXT_PUBLIC_SITE_URL` overrides the canonical origin. Production defaults to `https://telegram-bot-ui.hlixli.com`.
 - The catalog, pack pages, and sitemap use the existing server-side `EMOJI_RESOLVER_BOT_TOKEN`. Pack pages and the sitemap resolve data on request. The documentation and other site pages also render locally without the resolver.
 - Emoji mosaic maker (`/emoji/mosaic`): tiles are cut and encoded in the browser (mediabunny, WebCodecs VP9). Creating the
   pack on the page is off until two variables are set: `MOSAIC_BOT_TOKEN` (the bot that creates packs; its username is read
@@ -37,7 +51,7 @@ other host, put the app behind a proxy that overwrites them, or a caller can cho
   before its link leaves the server, and its owner can't start another pack for a day. In @BotFather run `/setdomain` for that bot with the site's domain so the
   Telegram Login Widget works. Visitors log in with Telegram and the bot creates the set under their own account, then sends
   them the mosaic. Limits are per instance: 10 packs an hour and 320 tiles per 10 minutes per user. To take a reported pack
-  down, call `deleteStickerSet` with that bot; Vercel logs show `mosaic: set created` with the owner's id.
+  down, call `deleteStickerSet` with that bot; `docker logs telegram-bot-ui-site` shows `mosaic: set created` with the owner's id.
 - The [Emoji Library API reference](https://telegram-bot-ui.hlixli.com/emoji/api-docs) documents pack search, pack contents, and reverse ID lookup.
 
 ## License

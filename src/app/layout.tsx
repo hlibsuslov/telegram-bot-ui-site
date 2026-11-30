@@ -3,7 +3,6 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { BOT_API, REPO_URL, SITE_DESCRIPTION, SITE_NAME, SITE_ORIGIN, SITE_TITLE, VERIFIED_ON, VERSION } from "@/content/site";
 import { siteUrl } from "@/lib/site-url";
 import { THEME_BOOT_SCRIPT } from "@/lib/theme";
-import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 // No preload: a preloaded font makes every page answer with Next's own Link header, which replaces the homepage's
@@ -169,7 +168,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
         />
         {children}
-        <Analytics />
       </body>
     </html>
   );
