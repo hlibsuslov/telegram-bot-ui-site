@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { JsonLd } from "@/components/emoji/json-ld";
@@ -18,21 +19,30 @@ export const metadata = emojiMetadata(EMOJI_KITS_PATH, TITLE, DESCRIPTION, "webs
   keywords: ["telegram emoji kit", "premium emoji icons", "telegram progress bar emoji", "custom emoji ui", "telegram bot message design"],
 });
 
-/** The catalog shows a couple of example screens; each kit page has its own. */
-const SHOWCASE_LIMIT = 2;
-
-/** How a kit is used, in three steps. */
+/** How a kit is used, in three steps, each with its duck (public/kits-steps, 192 px WebP). */
 const STEPS = [
-  { title: "Pick a kit", text: "Icons, bars, controls, charts or digits, shown at chat size." },
-  { title: "Add it to Telegram", text: "One tap per emoji set, like any emoji pack." },
-  { title: "Send it from your bot", text: "Copy a part's custom emoji ids or message HTML." },
+  { title: "Pick a kit", text: "Icons, bars, controls, charts or digits, shown at chat size.", duck: "/kits-steps/pick.webp" },
+  { title: "Add it to Telegram", text: "One tap per emoji set, like any emoji pack.", duck: "/kits-steps/add.webp" },
+  { title: "Send it from your bot", text: "Copy a part's custom emoji ids or message HTML.", duck: "/kits-steps/send.webp" },
 ];
+
+/** The kits a layout draws from: its own kit, then any a block or button borrows. */
+function layoutKits(layout: { kit?: unknown; blocks?: unknown }): string[] {
+  const blocks = Array.isArray(layout.blocks) ? layout.blocks : [];
+  const named = [layout.kit, ...blocks.map((b) => (b && typeof b === "object" ? (b as { kit?: unknown }).kit : undefined))];
+  return [...new Set(named.filter((k): k is string => typeof k === "string" && !!k))];
+}
 
 export default function EmojiKitsPage() {
   const kits = getKits();
   const bySlug = Object.fromEntries(kits.map((k) => [k.slug, k]));
   const cards = kits.map((k) => kitCard(k, bySlug));
-  const showcase = showcaseView(getShowcase(), bySlug);
+  const source = getShowcase();
+  const titles = Object.fromEntries(cards.map((k) => [k.slug, k.title]));
+  const showcase = showcaseView(source, bySlug).map((entry, i) => ({
+    ...entry,
+    kits: [...new Set(source[i].screens.flatMap((s) => layoutKits(s.layout)))].filter((k) => titles[k]).map((slug) => ({ slug, title: titles[slug] })),
+  }));
   return (
     <>
       <JsonLd value={emojiBreadcrumbs({ name: "Emoji Library", path: EMOJI_LIBRARY_PATH }, { name: "Emoji kits", path: EMOJI_KITS_PATH })} />
@@ -41,7 +51,7 @@ export default function EmojiKitsPage() {
         hasPart: cards.map((k) => ({ "@type": "CreativeWork", name: k.title, url: `${siteUrl()}${EMOJI_KITS_PATH}/${k.slug}` })),
       }} />
 
-      {/* A short title, the kits at once; what a kit is, how it is used and how to make one open from the buttons. */}
+      {/* A short title and the three steps, then the kits; what a kit is and how to make one open from the buttons. */}
       <header className="max-w-3xl px-1 pt-1 lg:pt-4">
         <h1 className="text-[24px] leading-tight font-semibold tracking-tight text-balance sm:text-[32px]">
           Interface parts for Telegram bot messages
@@ -51,25 +61,26 @@ export default function EmojiKitsPage() {
         </p>
       </header>
 
-      <InfoChips className="mt-4 px-1" items={[
+      {/* The three steps, each with its duck: a row on a wide screen, a strip that scrolls sideways on a phone. */}
+      <ol aria-label="How a kit is used" className="tg-scroll-x -mx-3 mt-4 flex snap-x snap-mandatory gap-2.5 overflow-x-auto px-3 pb-1 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 sm:pb-0">
+        {STEPS.map((s, i) => (
+          <li key={s.title} className="kit-panel flex w-[78%] shrink-0 snap-start items-center gap-3 rounded-2xl py-2.5 pr-4 pl-2.5 sm:w-auto">
+            <Image src={s.duck} alt="" width={80} height={80} unoptimized priority={i === 0} className="size-16 shrink-0 sm:size-20" />
+            <span className="min-w-0">
+              <span className="tg-accent block text-[12px] font-semibold tabular-nums">Step {i + 1}</span>
+              <span className="block text-[15px] leading-snug font-semibold">{s.title}</span>
+              <span className="tg-hint mt-0.5 block text-[13px] leading-snug">{s.text}</span>
+            </span>
+          </li>
+        ))}
+      </ol>
+
+      <InfoChips className="mt-3 px-1" items={[
         { label: "What it is", content: (
           <p className="text-[14px] leading-relaxed">
             A kit is a set of premium emoji drawn as UI: icons that stand beside two lines of text, bars that count in quarters, stars,
             switches, mini-charts and big digits. They sit in an ordinary message, so every Telegram app shows them, in light and dark themes.
           </p>
-        ) },
-        { label: "How to use", content: (
-          <ol className="grid gap-3 sm:grid-cols-3" aria-label="How a kit is used">
-            {STEPS.map((s, i) => (
-              <li key={s.title} className="flex gap-3">
-                <span aria-hidden="true" className="flex size-7 shrink-0 items-center justify-center rounded-full bg-[var(--tg-text)] text-[13px] font-semibold text-[var(--tg-card)] tabular-nums">{i + 1}</span>
-                <span className="min-w-0">
-                  <span className="block text-[15px] leading-snug font-semibold">{s.title}</span>
-                  <span className="tg-hint mt-0.5 block text-[13px] leading-snug">{s.text}</span>
-                </span>
-              </li>
-            ))}
-          </ol>
         ) },
         { label: "Make your own", content: (
           <>
@@ -99,9 +110,9 @@ export default function EmojiKitsPage() {
         <section id="screens" aria-labelledby="kits-screens" className="mt-14 scroll-mt-24">
           <div className="mb-4 max-w-2xl px-1">
             <h2 id="kits-screens" className="text-[22px] font-semibold tracking-tight">In a real message</h2>
-            <p className="tg-hint mt-1 text-[15px] leading-relaxed">Two screens built from the kits, as Telegram for Android draws them.</p>
+            <p className="tg-hint mt-1 text-[15px] leading-relaxed">Whole bot messages built from the kits, as Telegram for Android draws them.</p>
           </div>
-          <KitShowcase entries={showcase.slice(0, SHOWCASE_LIMIT)} />
+          <KitShowcase entries={showcase} />
         </section>
       ) : null}
     </>
