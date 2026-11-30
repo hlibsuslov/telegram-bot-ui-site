@@ -4,6 +4,7 @@
 // synchronous, so Cache Components treats them as predictable and prerenders the pages with them. The reads are
 // left out of output file tracing (turbopackIgnore): public/ ships next to the server as it is (Dockerfile).
 import "server-only";
+import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import {
@@ -38,17 +39,40 @@ export function kitFolders(dir = KITS_DIR): string[] {
     && existsSync(/* turbopackIgnore: true */ join(dir, name, "kit.json")));
 }
 
+const versions = new Map<string, string>();
+
+/** The first 10 hex digits of a file's SHA-1, read once per file and change (undefined when it is missing). */
+function fileVersion(file: string): string | undefined {
+  try {
+    const st = statSync(/* turbopackIgnore: true */ file);
+    const key = `${file}|${st.mtimeMs}|${st.size}`;
+    let v = versions.get(key);
+    if (!v) {
+      v = createHash("sha1").update(readFileSync(/* turbopackIgnore: true */ file)).digest("hex").slice(0, 10);
+      versions.set(key, v);
+    }
+    return v;
+  } catch {
+    return undefined;
+  }
+}
+
 /** One kit, or null when the folder is missing or its kit.json is not one this site can show. */
 export function readKit(slug: string, entry: KitsIndexEntry = { slug }, dir = KITS_DIR): Kit | null {
   if (!SLUG_RE.test(slug)) return null;
   const root = join(dir, slug);
   const manifest = readJson<KitManifest>(join(root, "kit.json"));
   if (!manifest || manifestProblems(manifest).length) return null;
-  // A video tile with a still beside it (tiles/s1/010.webm and 010.still.png) shows the still first.
+  // A video tile with a still beside it (tiles/s1/010.webm and 010.still.png) shows the still first. Every
+  // tile's URL carries a hash of its content, so browsers keep it until the picture changes.
   for (const s of manifest.sets) {
     for (const t of s.tiles) {
+      if (typeof t.file === "string") t.v = fileVersion(join(root, t.file));
       const still = t.format === "video" && typeof t.file === "string" && /\.webm$/.test(t.file) ? t.file.replace(/\.webm$/, ".still.png") : "";
-      if (still && existsSync(/* turbopackIgnore: true */ join(root, still))) t.still = still;
+      if (still && existsSync(/* turbopackIgnore: true */ join(root, still))) {
+        t.still = still;
+        t.stillV = fileVersion(join(root, still));
+      }
     }
   }
   let ids = readJson<KitIds>(join(root, "ids.json"));

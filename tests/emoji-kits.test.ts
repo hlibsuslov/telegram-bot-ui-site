@@ -8,7 +8,7 @@ import path from "node:path";
 import { describe, test } from "node:test";
 import {
   barPieceNames, columnPieces, defaultLayout, fallbackText, idsProblems, kitFacets, kitParts, layoutLines, manifestProblems, numberPieces,
-  packLinks, progressPieces, pyRound, segmentPieces, sparkPieces, starPieces, tileSrc, valuePieces, KitLayoutError,
+  packLinks, progressPieces, pyRound, segmentPieces, sparkPieces, starPieces, tileSrc, tileView, valuePieces, KitLayoutError,
   type Kit, type KitManifest, type Line,
 } from "@/lib/emoji-kits";
 import { KITS_DIR, getKits, getShowcase, kitFolders, readIndex, readKit } from "@/lib/emoji-kits-data";
@@ -74,6 +74,12 @@ describe("tile files stay inside their kit folder", () => {
   test("only plain relative tile names become URLs", () => {
     assert.equal(tileSrc("ui", "tiles/s1/000.png"), "/kits/ui/tiles/s1/000.png");
     assert.equal(tileSrc("live", "tiles/s2/021.webm"), "/kits/live/tiles/s2/021.webm");
+    // A content hash makes the URL cacheable for good (next.config.ts); anything else is left off.
+    assert.equal(tileSrc("ui", "tiles/s1/000.png", "37826759f6"), "/kits/ui/tiles/s1/000.png?v=37826759f6");
+    assert.equal(tileSrc("ui", "tiles/s1/000.png", "x&y=1"), "/kits/ui/tiles/s1/000.png");
+    const ui = getKits().find((k) => k.slug === "ui")!;
+    const first = tileView(ui, "s1", 0);
+    assert.match(first.src ?? "", /^\/kits\/ui\/tiles\/s1\/\d{3}\.png\?v=[0-9a-f]{10}$/, "a kit's tiles carry their content hash");
     for (const bad of ["../index.json", "tiles/../../x.png", "/etc/x.png", "https://example.com/a.png", "tiles/s1/a.svg", "tiles/s1/a.png?x"]) {
       assert.equal(tileSrc("ui", bad), null, bad);
     }
@@ -94,7 +100,7 @@ function tokens(lines: Line[]): string[][] {
       else (p.tiles ?? []).forEach((i, k) => where.set(at(i), `${kit.slug}/${p.name}@${p.plate ?? p.kind}#${k}`));
     }
   }
-  return lines.map((line) => line.map((r) => (r.kind === "tile" ? where.get(r.src ?? "") ?? `?${r.src}` : `~${["b", "i", "s", "u"].filter((f) => r[f as "b"]).join("")}|${r.t}`)));
+  return lines.map((line) => line.map((r) => (r.kind === "tile" ? where.get((r.src ?? "").split("?")[0]) ?? `?${r.src}` : `~${["b", "i", "s", "u"].filter((f) => r[f as "b"]).join("")}|${r.t}`)));
 }
 
 describe("every kit screen lays out line for line as emoji_kit.py layout_lines", () => {
