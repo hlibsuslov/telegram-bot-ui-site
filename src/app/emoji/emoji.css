@@ -164,3 +164,15 @@
 .kit-chat { background: var(--kit-chat); color: var(--tg-text); }
 /* A run of neighbouring video tiles in a line (kit-tiles.tsx TileRun); still runs are one canvas. */
 .kit-run { display: flex; flex: none; align-items: center; position: relative; }
+/* The showcase stage: the chat wallpaper of the picked tone, with a faint dot grid so the phone stands on something. */
+.kit-stage { background: radial-gradient(circle at 1px 1px, rgb(15 23 42 / 0.07) 1px, transparent 0) 0 0 / 18px 18px, #DFE6EE; border: 1px solid var(--kit-edge); }
+.kit-stage[data-tone="dark"] { background: radial-gradient(circle at 1px 1px, rgb(255 255 255 / 0.06) 1px, transparent 0) 0 0 / 18px 18px, #0E1621; color: #fff; }
+.kit-stage[data-tone="dark"] .kit-panel { background: #17212B; border-color: rgb(255 255 255 / 0.1); }
+.kit-stage[data-tone="dark"] .tg-hint { color: #8B9BAB; }
+.kit-stage[data-tone="dark"] .kit-seg { background: rgb(255 255 255 / 0.08); }
+.kit-stage[data-tone="dark"] .kit-seg > [aria-checked="true"] { background: #17212B; color: #fff; }
+.kit-stage[data-tone="light"] { color: #000; }
+.kit-stage[data-tone="light"] .kit-panel { background: #fff; border-color: #CAD5E2; }
+.kit-stage[data-tone="light"] .tg-hint { color: #62748E; }
+.kit-stage[data-tone="light"] .kit-seg { background: rgb(15 23 42 / 0.06); }
+.kit-stage[data-tone="light"] .kit-seg > [aria-checked="true"] { background: #fff; color: #000; }
