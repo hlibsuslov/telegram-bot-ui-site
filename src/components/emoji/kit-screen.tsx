@@ -3,9 +3,10 @@
 // Kit screens in a Telegram-like chat: a tg-emoji-layout/v1 file laid out as each client draws text mode (the
 // skill's `kit preview`) inside a flat phone frame, with the layout's keyboard under the message. The catalog shows
 // a few of them (KitShowcase); each kit page shows its own (KitScreens).
+import Link from "next/link";
 import { useState, useSyncExternalStore } from "react";
-import { Moon, Sun } from "lucide-react";
-import { CLIENTS, seamNote, type ClientMetrics } from "@/lib/emoji-kits";
+import { ArrowLeftRight, Bot, MessageSquareText, Moon, Rocket, SlidersHorizontal, Star, Sun, TrendingUp, type LucideIcon } from "lucide-react";
+import { CLIENTS, kitPath, seamNote, type ClientMetrics } from "@/lib/emoji-kits";
 import type { ButtonView, ScreenView } from "@/lib/emoji-kits-view";
 import { cn } from "@/lib/utils";
 import { KitLines, KitTile } from "./kit-tiles";
@@ -119,45 +120,97 @@ function Tabs({ labels, value, onChange, label }: { labels: string[]; value: num
   );
 }
 
-/** The catalog's screens, one at a time: the phone, and beside it on a wide screen what the screen shows. A
- *  before/after pair stands side by side on wide screens and switches on a phone. */
-export function KitShowcase({ entries }: { entries: { label: string; screens: ScreenView[] }[] }) {
+/** An icon per showcase scenario, matched on its label; anything else gets a generic one. */
+const SCENE_ICONS: [RegExp, LucideIcon][] = [
+  [/agent|plan/i, Bot], [/before|after/i, ArrowLeftRight], [/deploy|release|ship/i, Rocket],
+  [/review|rating/i, Star], [/setting/i, SlidersHorizontal], [/revenue|sales|chart/i, TrendingUp],
+];
+function sceneIcon(label: string): LucideIcon {
+  return SCENE_ICONS.find(([re]) => re.test(label))?.[1] ?? MessageSquareText;
+}
+/** The part of a screen title after its colon ("Agent plan: what the credits buy" → "what the credits buy"). */
+function sceneHint(screens: ScreenView[]) {
+  const t = screens.length === 2 ? "the same message, plain and with kit parts" : screens[0]?.title ?? "";
+  const i = t.indexOf(":");
+  return i >= 0 ? t.slice(i + 1).trim() : t;
+}
+
+export type ShowcaseEntry = { label: string; screens: ScreenView[]; kits: { slug: string; title: string }[] };
+
+/** The catalog's screens: scenarios to pick on the left (a sideways strip on a phone), and the chosen message on a
+ *  stage in the chat's wallpaper, with what it shows and the kits it is built from. A before/after pair stands side
+ *  by side on wide screens and switches on a phone. */
+export function KitShowcase({ entries }: { entries: ShowcaseEntry[] }) {
   const [n, setN] = useState(0);
   const [side, setSide] = useState(1);
   const [tone, setTone] = useTone();
   const entry = entries[n] ?? entries[0];
   if (!entry) return null;
   const pair = entry.screens.length === 2;
-  const first = entry.screens[0];
+  const shown = pair ? entry.screens[side] : entry.screens[0];
+  const count = entry.screens.reduce((m, s) => Math.max(m, s.count), 0);
   return (
-    <div className="flex min-w-0 flex-col gap-4">
-      <div className="flex flex-wrap items-center gap-2">
-        <div className="min-w-0 flex-1 basis-64"><Tabs labels={entries.map((e) => e.label)} value={n} onChange={(i) => { setN(i); setSide(1); }} label="Example screens" /></div>
-        <ToneSwitch tone={tone} onChange={setTone} />
+    <div className="grid min-w-0 gap-3 lg:grid-cols-[16rem_minmax(0,1fr)] lg:gap-5">
+      <div role="tablist" aria-label="Example messages" aria-orientation="vertical"
+        className="tg-scroll-x -mx-3 flex gap-2 overflow-x-auto px-3 pb-1 lg:mx-0 lg:flex-col lg:gap-1.5 lg:overflow-visible lg:px-0 lg:pb-0">
+        {entries.map((e, i) => {
+          const Icon = sceneIcon(e.label);
+          const on = i === n;
+          return (
+            <button key={`${e.label}-${i}`} type="button" role="tab" aria-selected={on} onClick={() => { setN(i); setSide(1); }}
+              className={cn("flex shrink-0 items-center gap-2.5 rounded-2xl border py-1.5 pr-3.5 pl-1.5 text-left transition-colors lg:py-2 lg:pr-3 lg:pl-2",
+                on ? "border-[var(--tg-accent)] bg-[var(--tg-card)] shadow-[0_0_0_1px_var(--tg-accent)]" : "border-[var(--kit-edge)] bg-[var(--tg-card)] hover:border-[var(--tg-hint)]")}>
+              <span aria-hidden="true" className={cn("inline-flex size-8 shrink-0 items-center justify-center rounded-[10px] transition-colors lg:size-9",
+                on ? "bg-[var(--tg-accent)] text-[var(--tg-accent-ink)]" : "tg-accent bg-[color-mix(in_srgb,var(--tg-accent)_14%,transparent)]")}>
+                <Icon className="size-[17px]" strokeWidth={2} />
+              </span>
+              <span className="min-w-0">
+                <span className="block text-[14px] leading-tight font-semibold whitespace-nowrap">{e.label}</span>
+                <span className="tg-hint mt-0.5 hidden truncate text-[12.5px] leading-snug lg:block">{sceneHint(e.screens)}</span>
+              </span>
+            </button>
+          );
+        })}
       </div>
-      {pair ? (
-        <div role="radiogroup" aria-label="Before or after" className="kit-seg inline-flex self-start rounded-xl p-0.5 text-sm lg:hidden">
-          {["Before", "After"].map((l, i) => (
-            <button key={l} type="button" role="radio" aria-checked={side === i} onClick={() => setSide(i)} className="h-8 rounded-[10px] px-4 font-medium">{l}</button>
-          ))}
+
+      <div role="tabpanel" aria-label={entry.label} className="kit-stage relative min-w-0 overflow-hidden rounded-3xl" data-tone={tone}>
+        <div className="flex flex-wrap items-center justify-between gap-2 px-3 pt-3 sm:px-5 sm:pt-4">
+          {pair ? (
+            <div role="radiogroup" aria-label="Before or after" className="kit-seg inline-flex rounded-xl p-0.5 text-sm xl:hidden">
+              {["Before", "After"].map((l, i) => (
+                <button key={l} type="button" role="radio" aria-checked={side === i} onClick={() => setSide(i)} className="h-8 rounded-[10px] px-4 font-medium">{l}</button>
+              ))}
+            </div>
+          ) : <span />}
+          <ToneSwitch tone={tone} onChange={setTone} />
         </div>
-      ) : null}
-      {pair ? (
-        <div className="grid items-start gap-6 lg:grid-cols-2">
-          {entry.screens.map((s, i) => (
-            <ChatPhone key={s.file} screen={s} tone={tone} caption={`${i ? "After" : "Before"}: ${s.about}`} className={cn(i !== side && "max-lg:hidden", "mx-auto lg:mx-0")} />
-          ))}
-        </div>
-      ) : (
-        <div className="grid items-start gap-4 lg:grid-cols-[380px_minmax(0,1fr)] lg:gap-10">
-          <ChatPhone screen={first} tone={tone} className="mx-auto lg:mx-0" />
-          <div className="min-w-0 px-1 lg:pt-2">
-            <h3 className="text-[17px] font-semibold">{first.title}</h3>
-            {first.about ? <p className="tg-hint mt-1.5 text-[15px] leading-relaxed">{first.about}</p> : null}
-            <p className="tg-hint mt-3 text-[13px]">{first.count} custom emoji in one message.</p>
+
+        <div className={cn("grid items-start gap-5 p-3 sm:p-5", pair ? "xl:grid-cols-2" : "xl:grid-cols-[380px_minmax(0,26rem)] xl:justify-center xl:gap-8")}>
+          {pair ? entry.screens.map((s, i) => (
+            <div key={s.file} className={cn(i !== side && "max-xl:hidden", "mx-auto w-full max-w-[380px]")}>
+              <span className={cn("mb-2 inline-flex h-6 items-center rounded-full px-2.5 text-[12px] font-semibold",
+                i ? "bg-[var(--tg-accent)] text-[var(--tg-accent-ink)]" : "kit-seg tg-hint")}>{i ? "After" : "Before"}</span>
+              <ChatPhone screen={s} tone={tone} className="shadow-[0_12px_32px_-16px_rgb(15_23_42/0.35)] rounded-[28px]" />
+            </div>
+          )) : <ChatPhone screen={shown} tone={tone} className="mx-auto shadow-[0_12px_32px_-16px_rgb(15_23_42/0.35)] rounded-[28px] xl:mx-0" />}
+
+          <div className={cn("kit-panel min-w-0 rounded-2xl p-4", pair ? "xl:col-span-2" : "xl:mt-2")}>
+            <h3 className="text-[17px] leading-snug font-semibold">{pair ? (side ? entry.screens[1].title : entry.screens[0].title) : shown.title}</h3>
+            {shown.about ? <p className="tg-hint mt-1.5 text-[14px] leading-relaxed text-pretty">{shown.about}</p> : null}
+            <p className="mt-3 text-[13px] font-medium tabular-nums">{count} custom emoji in one message</p>
+            {entry.kits.length ? (
+              <div className="mt-3 flex flex-wrap items-center gap-1.5">
+                <span className="tg-hint mr-0.5 text-[13px]">Built from</span>
+                {entry.kits.map((k) => (
+                  <Link key={k.slug} href={kitPath(k.slug)} className="tg-accent kit-seg inline-flex h-7 items-center rounded-full px-2.5 text-[13px] font-medium hover:underline">
+                    {k.title}
+                  </Link>
+                ))}
+              </div>
+            ) : null}
           </div>
         </div>
-      )}
+      </div>
     </div>
   );
 }
