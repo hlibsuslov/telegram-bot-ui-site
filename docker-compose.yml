@@ -1,5 +1,5 @@
 # The landing on our own server, behind Caddy (telegram-bot-ui.hlixli.com -> 127.0.0.1:3020).
-# Deployed by the server's deploy engine on every push to main (.github/workflows/deploy.yml);
+# Deployed by the server's deploy engine within two minutes of a push to main (a systemd timer polls origin/main);
 # by hand: docker compose --env-file .env build && docker compose --env-file .env up -d
 name: telegram-bot-ui-site
 

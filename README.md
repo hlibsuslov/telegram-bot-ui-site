@@ -20,9 +20,11 @@ and `py -3 -m unittest scripts/test_emoji_taxonomy.py`.
 ## Hosting
 
 The site runs on our own server as a Docker container (`Dockerfile`, `docker-compose.yml`): a Next.js standalone
-server on `127.0.0.1:3020`, behind Caddy at `telegram-bot-ui.hlixli.com`. Every push to `main` runs
-`.github/workflows/deploy.yml` on this repository's isolated self-hosted runner, which hands over to the server's
+server on `127.0.0.1:3020`, behind Caddy at `telegram-bot-ui.hlixli.com`. A systemd timer on the server
+(`telegram-bot-ui-site-autodeploy.timer`) checks `origin/main` every two minutes and hands a new commit to the server's
 deploy engine: it builds the image, probes the new container and rolls back to the previous image if a probe fails.
+No GitHub Actions runner is involved, because the repository is public: code from a pull request never runs on the
+server, only what is merged into `main`.
 Secrets live in `.env` next to the clone on the server (see `.env.example`); `EMOJI_RESOLVER_BOT_TOKEN` also reaches
 `next build` as a BuildKit secret, so the emoji library is prerendered with data. Logs: `docker logs telegram-bot-ui-site`.
 
