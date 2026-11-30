@@ -21,7 +21,7 @@
     {
       "key": "s1",
       "adaptive": false,
-      "title": "Work, apps & shopping logos 1 via @hlixli",
+      "title": "Work, apps & shopping logos via @hlixli 1",
       "tiles": [
         {
           "file": "tiles/s1/000.png",
@@ -1711,7 +1711,7 @@
     {
       "key": "s2",
       "adaptive": false,
-      "title": "Work, apps & shopping logos 2 via @hlixli",
+      "title": "Work, apps & shopping logos via @hlixli 2",
       "tiles": [
         {
           "file": "tiles/s2/000.png",
@@ -1822,7 +1822,7 @@
     {
       "key": "s3",
       "adaptive": true,
-      "title": "Work, apps & shopping logos · text colour via @hlixli",
+      "title": "Work, apps & shopping logos via @hlixli · text colour",
       "tiles": [
         {
           "file": "tiles/s3/000.png",

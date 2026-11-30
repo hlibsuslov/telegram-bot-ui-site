@@ -29,8 +29,9 @@ export const kitPath = (slug: string) => `${EMOJI_KITS_PATH}/${slug}`;
 
 // ---------------------------------------------------------------- the files
 
-/** `still`: set by the loader when a video tile has a still PNG beside it (scripts/kit_stills.py). */
-export interface KitTileFile { file?: string; emoji: string; format: "static" | "video" | string; still?: string }
+/** Set by the loader: `still` when a video tile has a still PNG beside it (scripts/kit_stills.py); `v` and
+ *  `stillV`, short hashes of the files' content, so a tile's URL changes whenever its picture does. */
+export interface KitTileFile { file?: string; emoji: string; format: "static" | "video" | string; still?: string; v?: string; stillV?: string }
 export interface KitPart {
   name: string;
   /** icon (2x2), cover (the set's icon), bar, divider, inline (one text-coloured glyph), piece (adopted sets) */
@@ -132,8 +133,10 @@ export class KitLayoutError extends Error {}
 
 const setOf = (kit: Kit, key: string) => kit.manifest.sets.find((s) => s.key === key);
 
-export function tileSrc(slug: string, file: string | undefined): string | null {
-  return file && SLUG_RE.test(slug) && FILE_RE.test(file) ? `${KITS_PUBLIC}/${slug}/${file}` : null;
+/** A tile's URL; with the file's content hash `v` it may be cached for good (next.config.ts). */
+export function tileSrc(slug: string, file: string | undefined, v?: string): string | null {
+  if (!file || !SLUG_RE.test(slug) || !FILE_RE.test(file)) return null;
+  return `${KITS_PUBLIC}/${slug}/${file}${v && /^[0-9a-f]{6,16}$/.test(v) ? `?v=${v}` : ""}`;
 }
 
 export function tileId(kit: Kit, setKey: string, index: number): string | null {
@@ -145,8 +148,8 @@ export function tileView(kit: Kit, setKey: string, index: number): TileView {
   const s = setOf(kit, setKey);
   const t = s?.tiles[index];
   if (!s || !t) throw new KitLayoutError(`${kit.slug}: no tile ${setKey}:${index}`);
-  const view: TileView = { src: tileSrc(kit.slug, t.file), emoji: t.emoji, id: tileId(kit, setKey, index), adaptive: !!s.adaptive, video: t.format === "video" };
-  if (view.video && t.still) view.still = tileSrc(kit.slug, t.still);
+  const view: TileView = { src: tileSrc(kit.slug, t.file, t.v), emoji: t.emoji, id: tileId(kit, setKey, index), adaptive: !!s.adaptive, video: t.format === "video" };
+  if (view.video && t.still) view.still = tileSrc(kit.slug, t.still, t.stillV);
   return view;
 }
 
