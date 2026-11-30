@@ -1,0 +1,35 @@
+# The landing on our own server, behind Caddy (telegram-bot-ui.hlixli.com -> 127.0.0.1:3020).
+# Deployed by the server's deploy engine within two minutes of a push to main (a systemd timer polls origin/main);
+# by hand: docker compose --env-file .env build && docker compose --env-file .env up -d
+name: telegram-bot-ui-site
+
+services:
+  web:
+    image: telegram-bot-ui-site:latest
+    container_name: telegram-bot-ui-site
+    build:
+      context: .
+      dockerfile: Dockerfile
+      secrets:
+        - emoji_resolver_bot_token
+    env_file:
+      - .env
+    ports:
+      - "127.0.0.1:3020:3000"
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 1g
+    memswap_limit: 1536m
+    pids_limit: 256
+    environment:
+      NODE_OPTIONS: --max-old-space-size=640
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+
+secrets:
+  emoji_resolver_bot_token:
+    environment: EMOJI_RESOLVER_BOT_TOKEN

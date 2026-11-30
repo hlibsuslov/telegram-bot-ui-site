@@ -1,0 +1,16 @@
+.git
+.github
+.next
+node_modules
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.claude
+.vercel
+.emoji-sheets
+.emoji-taxonomy
+coverage
+Dockerfile
+docker-compose.yml
+.dockerignore
