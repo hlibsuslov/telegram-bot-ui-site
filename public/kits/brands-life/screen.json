@@ -1,0 +1,50 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "The team's day",
+ "kind": "notification",
+ "kit": "brands-life",
+ "about": "Work tools by logo, a text-colour divider, an inline glyph for the footer line.",
+ "blocks": [
+  {
+   "type": "item",
+   "icon": "notion",
+   "title": "Notion",
+   "subtitle": "3 new pages"
+  },
+  {
+   "type": "item",
+   "icon": "figma",
+   "title": "Figma",
+   "subtitle": "the checkout mock-up is ready for review"
+  },
+  {
+   "type": "item",
+   "icon": "jira",
+   "title": "Jira",
+   "subtitle": "7 tasks closed, 2 overdue"
+  },
+  {
+   "type": "divider",
+   "kit": "ui",
+   "width": 8
+  },
+  {
+   "type": "inline",
+   "kit": "ui",
+   "icon": "clock",
+   "text": "Next digest tomorrow at 9:00"
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "Open all",
+    "id": "open"
+   },
+   {
+    "label": "Less often",
+    "id": "mute"
+   }
+  ]
+ ]
+}

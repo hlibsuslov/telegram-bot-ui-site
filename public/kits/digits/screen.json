@@ -1,0 +1,36 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Countdown to launch",
+ "kind": "notification",
+ "kit": "digits",
+ "about": "A countdown on white cards, text-colour digits for the date below; edit the message to tick.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Sales open in",
+   "bold": true
+  },
+  {
+   "type": "number",
+   "plate": "white",
+   "value": "03:14:27",
+   "gap": false
+  },
+  {
+   "type": "number",
+   "plate": "none",
+   "value": "1.12",
+   "title": "at 12:00 UTC",
+   "subtitle": "Monday"
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "Remind me",
+    "id": "remind",
+    "style": "primary"
+   }
+  ]
+ ]
+}

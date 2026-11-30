@@ -1,0 +1,60 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Which model should answer",
+ "kind": "menu",
+ "kit": "brands-tech",
+ "about": "A provider picker by logo; the subtitles only say who makes each model.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Pick a model for this chat",
+   "bold": true
+  },
+  {
+   "type": "item",
+   "icon": "claude",
+   "title": "Claude",
+   "subtitle": "Anthropic"
+  },
+  {
+   "type": "item",
+   "icon": "googlegemini",
+   "title": "Gemini",
+   "subtitle": "Google"
+  },
+  {
+   "type": "item",
+   "icon": "mistralai",
+   "title": "Mistral",
+   "subtitle": "Mistral AI"
+  },
+  {
+   "type": "item",
+   "icon": "deepseek",
+   "title": "DeepSeek",
+   "subtitle": "DeepSeek"
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "Claude",
+    "id": "m1"
+   },
+   {
+    "label": "Gemini",
+    "id": "m2"
+   }
+  ],
+  [
+   {
+    "label": "Mistral",
+    "id": "m3"
+   },
+   {
+    "label": "DeepSeek",
+    "id": "m4"
+   }
+  ]
+ ]
+}

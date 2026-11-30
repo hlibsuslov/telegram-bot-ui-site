@@ -34,6 +34,7 @@ export function GET() {
     "",
     `- [Telegram premium emoji library](${o}/emoji): search packs by name, meaning or emoji; copy custom emoji IDs, message HTML and bot button icons. Also in [Russian](${o}/emoji/ru) and [Ukrainian](${o}/emoji/uk).`,
     `- [Emoji mosaic maker](${o}/emoji/mosaic): turn a picture, GIF or video into a Telegram premium emoji pack that rebuilds it in one message. Also in [Russian](${o}/emoji/ru/mosaic) and [Ukrainian](${o}/emoji/uk/mosaic).`,
+    `- [Emoji kits](${o}/emoji/kits): premium emoji packs made as interface parts (2x2 icons beside two lines of text, progress and value bars, dividers, animated states), previewed as each Telegram client lays them out.`,
     `- [Custom emoji guide](${o}/emoji/custom-emoji-guide) and [JSON API, ID lookup and MCP server](${o}/emoji/api-docs) ([OpenAPI](${o}/api/emoji-openapi.json), MCP at ${o}/api/mcp).`,
     `- [bot-ui Studio](${o}/studio): map a bot's screens and test its flows.`,
     "",

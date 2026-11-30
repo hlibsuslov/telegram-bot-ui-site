@@ -1,0 +1,54 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Order 4821 is on its way",
+ "kind": "status",
+ "kit": "status",
+ "about": "A delivery timeline: status plates carry the state (green done, amber now), one progress bar.",
+ "blocks": [
+  {
+   "type": "bar",
+   "kit": "ui",
+   "style": "progress",
+   "color": "blue",
+   "value": 0.62,
+   "width": 8,
+   "label": "62% of the way"
+  },
+  {
+   "type": "item",
+   "icon": "check",
+   "plate": "green",
+   "title": "Paid",
+   "subtitle": "today, 09:12"
+  },
+  {
+   "type": "item",
+   "icon": "clock",
+   "plate": "amber",
+   "title": "On the way",
+   "subtitle": "the courier arrives by 18:00"
+  },
+  {
+   "type": "item",
+   "icon": "info",
+   "plate": "blue",
+   "title": "Handover",
+   "subtitle": "with the code from the text message"
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "Track",
+    "id": "track",
+    "url": "https://example.com/track/4821"
+   }
+  ],
+  [
+   {
+    "label": "Support",
+    "id": "support"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "The agent at work",
+ "kind": "status",
+ "kit": "live",
+ "about": "One animated icon for the live state, a pulsing step in a segment bar, a striped bar for work with no known share; edit the message to still parts when the run ends.",
+ "blocks": [
+  {
+   "type": "item",
+   "icon": "loader-spin",
+   "title": "Writing payment tests",
+   "bar": {
+    "style": "segments-live",
+    "color": "green",
+    "value": 0.6,
+    "width": 5
+   },
+   "subtitle": "step 3 of 5"
+  },
+  {
+   "type": "item",
+   "icon": "settings-spin",
+   "title": "Building the image",
+   "bar": {
+    "style": "stripes",
+    "color": "blue",
+    "width": 5
+   },
+   "subtitle": "running"
+  },
+  {
+   "type": "item",
+   "icon": "check-draw",
+   "title": "Linter",
+   "subtitle": "no warnings"
+  },
+  {
+   "type": "text",
+   "text": "I will update this message when I am done.",
+   "italic": true
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "Details",
+    "id": "details"
+   },
+   {
+    "label": "Stop",
+    "id": "stop",
+    "style": "danger"
+   }
+  ]
+ ]
+}

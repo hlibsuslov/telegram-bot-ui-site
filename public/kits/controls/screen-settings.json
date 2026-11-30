@@ -1,0 +1,86 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Notification settings",
+ "kind": "form",
+ "kit": "controls",
+ "about": "Toggles two emoji wide for on/off settings, radio buttons for one choice of several; each row still needs a keyboard button to change it.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Notifications",
+   "bold": true
+  },
+  {
+   "type": "toggles",
+   "color": "blue",
+   "gap": false,
+   "items": [
+    {
+     "text": "New orders",
+     "on": true
+    },
+    {
+     "text": "Buyer messages",
+     "on": true
+    },
+    {
+     "text": "Sound at night"
+    },
+    {
+     "text": "Weekly report"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "How often to send the summary",
+   "bold": true
+  },
+  {
+   "type": "checklist",
+   "style": "radios",
+   "color": "blue",
+   "gap": false,
+   "items": [
+    {
+     "text": "Right away"
+    },
+    {
+     "text": "Once a day",
+     "on": true
+    },
+    {
+     "text": "Once a week"
+    }
+   ]
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "Orders",
+    "id": "t_orders"
+   },
+   {
+    "label": "Messages",
+    "id": "t_msgs"
+   }
+  ],
+  [
+   {
+    "label": "Night sound",
+    "id": "t_night"
+   },
+   {
+    "label": "Report",
+    "id": "t_report"
+   }
+  ],
+  [
+   {
+    "label": "Summary frequency",
+    "id": "freq"
+   }
+  ]
+ ]
+}
