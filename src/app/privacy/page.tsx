@@ -22,16 +22,10 @@ export default function PrivacyPage() {
           <h1 className="text-3xl font-semibold tracking-tight">Privacy</h1>
           <div className="mt-8 flex flex-col gap-6 text-sm leading-6 text-muted-foreground [&_h2]:text-base [&_h2]:font-semibold [&_h2]:text-foreground">
             <section>
-              <h2>Analytics without cookies</h2>
+              <h2>No analytics</h2>
               <p>
-                The site uses Vercel Web Analytics to count page views by page, referrer, country, browser and device
-                type, and to see what is searched in the emoji library and which snippets are copied. The data is used
-                only to improve the site.
-              </p>
-              <p className="mt-2">
-                Analytics sets no cookies and stores nothing in your browser. Visitors are told apart only within a
-                day, by a hash of the request that is discarded after 24 hours, so you are not recognised on a later
-                visit.
+                The site runs no analytics or tracking scripts and sets no cookies for them. Searches in the emoji library
+                and copied snippets are not recorded.
               </p>
             </section>
             <section>
