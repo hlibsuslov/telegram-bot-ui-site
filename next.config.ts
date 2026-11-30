@@ -24,6 +24,8 @@ const AGENT_LINKS = [
 ].join(", ");
 
 const nextConfig: NextConfig = {
+  // Self-hosted as a container (Dockerfile): .next/standalone carries server.js and only the traced node_modules.
+  output: "standalone",
   async headers() {
     return [
       ...AGENT_DOCS.map(({ source, type }) => ({ source, headers: [{ key: "Content-Type", value: type }] })),
