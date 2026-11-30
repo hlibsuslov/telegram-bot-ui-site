@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { ArrowLeft } from "lucide-react";
 import { Disclaimer } from "@/components/emoji/disclaimer";
+import { SectionTabs } from "@/components/emoji/section-tabs";
 import { ThemeToggle } from "@/components/site/theme-toggle";
 import "./emoji.css";
 
@@ -18,17 +19,17 @@ export default function EmojiLayout({ children }: { children: ReactNode }) {
       </a>
       <header className="sticky top-0 z-40 px-3 pt-3 sm:px-5 2xl:px-8">
         <div className="tg-bar mx-auto flex h-14 max-w-[1760px] items-center gap-2 rounded-2xl px-2 sm:gap-3 sm:px-3">
-          <Link href="/" className="tg-cell inline-flex h-10 shrink-0 items-center gap-1.5 rounded-xl pr-3 pl-2 text-sm font-medium">
+          <Link href="/" aria-label="Back to telegram-bot-ui" className="tg-cell inline-flex size-10 shrink-0 items-center justify-center gap-1.5 rounded-xl text-sm font-medium sm:w-auto sm:pr-3 sm:pl-2">
             <ArrowLeft aria-hidden="true" className="tg-accent size-[18px]" />
             <span className="hidden sm:inline">telegram-bot-ui</span>
-            <span className="sm:hidden">Back</span>
           </Link>
-          <span className="h-6 w-px bg-[var(--tg-sep)]" aria-hidden="true" />
-          <Link href="/emoji" className="flex min-w-0 items-center gap-2.5 rounded-lg font-semibold">
+          <span className="hidden h-6 w-px bg-[var(--tg-sep)] sm:block" aria-hidden="true" />
+          <Link href="/emoji" className="hidden min-w-0 items-center gap-2.5 rounded-lg font-semibold sm:flex">
             <Image src="/icon.svg" alt="" width={26} height={26} className="rounded-lg" />
             <span className="truncate">Emoji library</span>
           </Link>
-          <nav aria-label="Site" className="ml-auto flex items-center gap-1 text-sm">
+          <SectionTabs className="min-w-0 flex-1 sm:hidden" />
+          <nav aria-label="Site" className="flex items-center gap-1 text-sm sm:ml-auto">
             <Link href="/emoji/kits" className="tg-cell tg-hint hidden rounded-lg px-2.5 py-1.5 sm:inline">Kits</Link>
             <Link href="/emoji/mosaic" className="tg-cell tg-hint hidden rounded-lg px-2.5 py-1.5 sm:inline">Mosaic maker</Link>
             <Link href="/studio" className="tg-cell tg-hint hidden rounded-lg px-2.5 py-1.5 md:inline">Studio</Link>
