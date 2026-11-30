@@ -1,0 +1,2412 @@
+{
+  "schema": "tg-emoji-kit/v1",
+  "title": "Social, pay & crypto logos via @hlixli",
+  "seam": 0.11,
+  "preset": "starter",
+  "picker_columns": 8,
+  "library": {
+    "name": "simple-icons",
+    "title": "Simple Icons (brand logos)",
+    "license": "CC0-1.0"
+  },
+  "plates": {
+    "brand": {
+      "fill": "brand",
+      "glyph": "auto"
+    }
+  },
+  "made": "2026-11-30",
+  "made_by": "telegram-bot-ui emoji_kit.py",
+  "sets": [
+    {
+      "key": "s1",
+      "adaptive": false,
+      "title": "Social, pay & crypto logos via @hlixli",
+      "tiles": [
+        {
+          "file": "tiles/s1/000.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/001.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/002.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/003.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/004.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/005.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/006.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/007.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/008.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/009.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/010.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/011.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/012.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/013.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/014.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/015.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/016.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/017.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/018.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/019.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/020.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/021.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/022.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/023.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/024.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/025.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/026.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/027.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/028.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/029.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/030.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/031.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/032.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/033.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/034.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/035.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/036.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/037.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/038.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/039.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/040.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/041.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/042.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/043.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/044.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/045.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/046.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/047.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/048.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/049.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/050.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/051.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/052.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/053.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/054.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/055.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/056.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/057.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/058.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/059.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/060.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/061.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/062.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/063.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/064.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/065.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/066.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/067.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/068.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/069.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/070.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/071.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/072.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/073.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/074.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/075.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/076.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/077.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/078.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/079.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/080.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/081.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/082.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/083.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/084.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/085.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/086.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/087.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/088.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/089.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/090.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/091.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/092.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/093.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/094.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/095.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/096.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/097.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/098.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/099.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/100.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/101.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/102.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/103.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/104.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/105.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/106.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/107.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/108.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/109.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/110.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/111.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/112.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/113.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/114.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/115.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/116.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/117.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/118.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/119.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/120.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/121.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/122.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/123.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/124.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/125.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/126.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/127.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/128.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/129.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/130.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/131.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/132.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/133.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/134.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/135.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/136.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/137.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/138.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/139.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/140.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/141.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/142.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/143.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/144.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/145.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/146.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/147.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/148.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/149.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/150.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/151.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/152.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/153.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/154.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/155.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/156.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/157.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/158.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/159.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/160.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/161.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/162.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/163.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/164.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/165.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/166.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/167.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/168.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/169.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/170.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/171.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/172.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/173.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/174.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/175.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/176.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/177.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/178.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/179.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/180.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/181.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/182.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/183.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/184.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/185.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/186.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/187.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/188.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/189.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/190.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/191.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/192.png",
+          "emoji": "💬",
+          "format": "static"
+        }
+      ],
+      "parts": [
+        {
+          "name": "cover",
+          "kind": "cover",
+          "glyph": "telegram",
+          "plate": "brand",
+          "set": "s1",
+          "tiles": [
+            192
+          ]
+        },
+        {
+          "name": "telegram",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            0,
+            1,
+            8,
+            9
+          ]
+        },
+        {
+          "name": "whatsapp",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            2,
+            3,
+            10,
+            11
+          ]
+        },
+        {
+          "name": "discord",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            4,
+            5,
+            12,
+            13
+          ]
+        },
+        {
+          "name": "signal",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            6,
+            7,
+            14,
+            15
+          ]
+        },
+        {
+          "name": "instagram",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            16,
+            17,
+            24,
+            25
+          ]
+        },
+        {
+          "name": "youtube",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            18,
+            19,
+            26,
+            27
+          ]
+        },
+        {
+          "name": "tiktok",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            20,
+            21,
+            28,
+            29
+          ]
+        },
+        {
+          "name": "reddit",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            22,
+            23,
+            30,
+            31
+          ]
+        },
+        {
+          "name": "facebook",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            32,
+            33,
+            40,
+            41
+          ]
+        },
+        {
+          "name": "threads",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            34,
+            35,
+            42,
+            43
+          ]
+        },
+        {
+          "name": "vk",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            36,
+            37,
+            44,
+            45
+          ]
+        },
+        {
+          "name": "twitch",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            38,
+            39,
+            46,
+            47
+          ]
+        },
+        {
+          "name": "pinterest",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            48,
+            49,
+            56,
+            57
+          ]
+        },
+        {
+          "name": "snapchat",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            50,
+            51,
+            58,
+            59
+          ]
+        },
+        {
+          "name": "mastodon",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            52,
+            53,
+            60,
+            61
+          ]
+        },
+        {
+          "name": "bluesky",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            54,
+            55,
+            62,
+            63
+          ]
+        },
+        {
+          "name": "wechat",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            64,
+            65,
+            72,
+            73
+          ]
+        },
+        {
+          "name": "viber",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            66,
+            67,
+            74,
+            75
+          ]
+        },
+        {
+          "name": "line",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            68,
+            69,
+            76,
+            77
+          ]
+        },
+        {
+          "name": "messenger",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            70,
+            71,
+            78,
+            79
+          ]
+        },
+        {
+          "name": "visa",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            80,
+            81,
+            88,
+            89
+          ]
+        },
+        {
+          "name": "mastercard",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            82,
+            83,
+            90,
+            91
+          ]
+        },
+        {
+          "name": "paypal",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            84,
+            85,
+            92,
+            93
+          ]
+        },
+        {
+          "name": "stripe",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            86,
+            87,
+            94,
+            95
+          ]
+        },
+        {
+          "name": "applepay",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            96,
+            97,
+            104,
+            105
+          ]
+        },
+        {
+          "name": "googlepay",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            98,
+            99,
+            106,
+            107
+          ]
+        },
+        {
+          "name": "revolut",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            100,
+            101,
+            108,
+            109
+          ]
+        },
+        {
+          "name": "wise",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            102,
+            103,
+            110,
+            111
+          ]
+        },
+        {
+          "name": "klarna",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            112,
+            113,
+            120,
+            121
+          ]
+        },
+        {
+          "name": "alipay",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            114,
+            115,
+            122,
+            123
+          ]
+        },
+        {
+          "name": "americanexpress",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            116,
+            117,
+            124,
+            125
+          ]
+        },
+        {
+          "name": "monzo",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            118,
+            119,
+            126,
+            127
+          ]
+        },
+        {
+          "name": "n26",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            128,
+            129,
+            136,
+            137
+          ]
+        },
+        {
+          "name": "qiwi",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            130,
+            131,
+            138,
+            139
+          ]
+        },
+        {
+          "name": "bitcoin",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            132,
+            133,
+            140,
+            141
+          ]
+        },
+        {
+          "name": "ethereum",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            134,
+            135,
+            142,
+            143
+          ]
+        },
+        {
+          "name": "ton",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            144,
+            145,
+            152,
+            153
+          ]
+        },
+        {
+          "name": "tether",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            146,
+            147,
+            154,
+            155
+          ]
+        },
+        {
+          "name": "solana",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            148,
+            149,
+            156,
+            157
+          ]
+        },
+        {
+          "name": "binance",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            150,
+            151,
+            158,
+            159
+          ]
+        },
+        {
+          "name": "coinbase",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            160,
+            161,
+            168,
+            169
+          ]
+        },
+        {
+          "name": "polygon",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            162,
+            163,
+            170,
+            171
+          ]
+        },
+        {
+          "name": "dogecoin",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            164,
+            165,
+            172,
+            173
+          ]
+        },
+        {
+          "name": "litecoin",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            166,
+            167,
+            174,
+            175
+          ]
+        },
+        {
+          "name": "xrp",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            176,
+            177,
+            184,
+            185
+          ]
+        },
+        {
+          "name": "cardano",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            178,
+            179,
+            186,
+            187
+          ]
+        },
+        {
+          "name": "bnbchain",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            180,
+            181,
+            188,
+            189
+          ]
+        },
+        {
+          "name": "ripple",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            182,
+            183,
+            190,
+            191
+          ]
+        }
+      ]
+    },
+    {
+      "key": "s2",
+      "adaptive": true,
+      "title": "Social, pay & crypto logos · text colour via @hlixli",
+      "tiles": [
+        {
+          "file": "tiles/s2/000.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/001.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/002.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/003.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/004.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/005.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/006.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/007.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/008.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/009.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/010.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/011.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/012.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/013.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/014.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/015.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/016.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/017.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/018.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/019.png",
+          "emoji": "💬",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/020.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/021.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/022.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/023.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/024.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/025.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/026.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/027.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/028.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/029.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/030.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/031.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/032.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/033.png",
+          "emoji": "💳",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/034.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/035.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/036.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/037.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/038.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/039.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/040.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/041.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/042.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/043.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/044.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/045.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/046.png",
+          "emoji": "🪙",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/047.png",
+          "emoji": "🪙",
+          "format": "static"
+        }
+      ],
+      "parts": [
+        {
+          "name": "telegram",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            0
+          ]
+        },
+        {
+          "name": "whatsapp",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            1
+          ]
+        },
+        {
+          "name": "discord",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            2
+          ]
+        },
+        {
+          "name": "signal",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            3
+          ]
+        },
+        {
+          "name": "instagram",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            4
+          ]
+        },
+        {
+          "name": "youtube",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            5
+          ]
+        },
+        {
+          "name": "tiktok",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            6
+          ]
+        },
+        {
+          "name": "reddit",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            7
+          ]
+        },
+        {
+          "name": "facebook",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            8
+          ]
+        },
+        {
+          "name": "threads",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            9
+          ]
+        },
+        {
+          "name": "vk",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            10
+          ]
+        },
+        {
+          "name": "twitch",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            11
+          ]
+        },
+        {
+          "name": "pinterest",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            12
+          ]
+        },
+        {
+          "name": "snapchat",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            13
+          ]
+        },
+        {
+          "name": "mastodon",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            14
+          ]
+        },
+        {
+          "name": "bluesky",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            15
+          ]
+        },
+        {
+          "name": "wechat",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            16
+          ]
+        },
+        {
+          "name": "viber",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            17
+          ]
+        },
+        {
+          "name": "line",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            18
+          ]
+        },
+        {
+          "name": "messenger",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            19
+          ]
+        },
+        {
+          "name": "visa",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            20
+          ]
+        },
+        {
+          "name": "mastercard",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            21
+          ]
+        },
+        {
+          "name": "paypal",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            22
+          ]
+        },
+        {
+          "name": "stripe",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            23
+          ]
+        },
+        {
+          "name": "applepay",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            24
+          ]
+        },
+        {
+          "name": "googlepay",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            25
+          ]
+        },
+        {
+          "name": "revolut",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            26
+          ]
+        },
+        {
+          "name": "wise",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            27
+          ]
+        },
+        {
+          "name": "klarna",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            28
+          ]
+        },
+        {
+          "name": "alipay",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            29
+          ]
+        },
+        {
+          "name": "americanexpress",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            30
+          ]
+        },
+        {
+          "name": "monzo",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            31
+          ]
+        },
+        {
+          "name": "n26",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            32
+          ]
+        },
+        {
+          "name": "qiwi",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            33
+          ]
+        },
+        {
+          "name": "bitcoin",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            34
+          ]
+        },
+        {
+          "name": "ethereum",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            35
+          ]
+        },
+        {
+          "name": "ton",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            36
+          ]
+        },
+        {
+          "name": "tether",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            37
+          ]
+        },
+        {
+          "name": "solana",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            38
+          ]
+        },
+        {
+          "name": "binance",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            39
+          ]
+        },
+        {
+          "name": "coinbase",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            40
+          ]
+        },
+        {
+          "name": "polygon",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            41
+          ]
+        },
+        {
+          "name": "dogecoin",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            42
+          ]
+        },
+        {
+          "name": "litecoin",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            43
+          ]
+        },
+        {
+          "name": "xrp",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            44
+          ]
+        },
+        {
+          "name": "cardano",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            45
+          ]
+        },
+        {
+          "name": "bnbchain",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            46
+          ]
+        },
+        {
+          "name": "ripple",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            47
+          ]
+        }
+      ]
+    }
+  ],
+  "collections": [
+    "social",
+    "pay",
+    "crypto"
+  ]
+}

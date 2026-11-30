@@ -1,0 +1,49 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Service status",
+ "kind": "status",
+ "kit": "status",
+ "about": "Status plates as the whole message: green up, amber degraded, red down; a striped bar while an incident is open.",
+ "blocks": [
+  {
+   "type": "item",
+   "icon": "check",
+   "plate": "green",
+   "title": "API",
+   "subtitle": "up · 99.98% this month"
+  },
+  {
+   "type": "item",
+   "icon": "alert",
+   "plate": "amber",
+   "title": "Job queue",
+   "subtitle": "about 2 minutes behind"
+  },
+  {
+   "type": "item",
+   "icon": "x",
+   "plate": "red",
+   "title": "Mail is down",
+   "bar": {
+    "kit": "live",
+    "style": "stripes",
+    "color": "blue",
+    "width": 4
+   },
+   "subtitle": "since 13:40"
+  },
+  {
+   "type": "text",
+   "text": "We are on it and will post here when it is fixed.",
+   "italic": true
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "Subscribe to updates",
+    "id": "subscribe"
+   }
+  ]
+ ]
+}

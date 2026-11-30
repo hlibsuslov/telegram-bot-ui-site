@@ -52,6 +52,9 @@ its pages redirect here (`next.config.ts`).
   Telegram Login Widget works. Visitors log in with Telegram and the bot creates the set under their own account, then sends
   them the mosaic. Limits are per instance: 10 packs an hour and 320 tiles per 10 minutes per user. To take a reported pack
   down, call `deleteStickerSet` with that bot; `docker logs telegram-bot-ui-site` shows `mosaic: set created` with the owner's id.
+- Emoji kits (`/emoji/kits`): premium emoji packs made as interface parts by the skill's `tgui.py kit`, one folder per kit
+  in `public/kits/` plus `public/kits/index.json`. Adding a kit, the file formats and what `npm test` checks: [docs/emoji-kits.md](docs/emoji-kits.md).
+  The site only links to published sets (`ids.json`); it never publishes or holds a bot token for them.
 - The [Emoji Library API reference](https://telegram-bot-ui.hlixli.com/emoji/api-docs) documents pack search, pack contents, and reverse ID lookup.
 
 ## License

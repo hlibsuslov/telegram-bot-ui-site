@@ -34,6 +34,8 @@ const nextConfig: NextConfig = {
       { source: "/", headers: [{ key: "Link", value: AGENT_LINKS }] },
       ...["/emoji", "/emoji/:path*"].map((source) => ({ source, headers: [{ key: "Content-Security-Policy", value: EMOJI_CSP }] })),
       ...["/api/emoji-search", "/api/emoji-pack/:name"].map((source) => ({ source, headers: [{ key: "X-Robots-Tag", value: "noindex" }] })),
+      // Emoji kit files (public/kits): tiles, manifests and the tool's contact sheets are data for /emoji/kits pages.
+      { source: "/kits/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex" }] },
     ];
   },
   // The site moved to SITE_ORIGIN. Pages on the old vercel.app address redirect for good; /api/* stays

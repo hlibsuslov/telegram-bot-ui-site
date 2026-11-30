@@ -1,0 +1,317 @@
+{
+  "schema": "tg-emoji-kit/v1",
+  "title": "Stars, checks, switches via @hlixli",
+  "seam": 0.11,
+  "preset": "controls",
+  "picker_columns": 8,
+  "library": {
+    "name": "builtin",
+    "title": "Built-in (this skill)",
+    "license": "MIT"
+  },
+  "plates": {
+    "black": {
+      "fill": "#0F172A",
+      "glyph": "#FFFFFF",
+      "ring": "#62748E"
+    }
+  },
+  "made": "2026-11-30",
+  "made_by": "telegram-bot-ui emoji_kit.py",
+  "sets": [
+    {
+      "key": "s1",
+      "adaptive": false,
+      "title": "Stars, checks, switches via @hlixli",
+      "tiles": [
+        {
+          "file": "tiles/s1/000.png",
+          "emoji": "⭐",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/001.png",
+          "emoji": "✨",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/002.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/003.png",
+          "emoji": "✅",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/004.png",
+          "emoji": "⬜",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/005.png",
+          "emoji": "➖",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/006.png",
+          "emoji": "✅",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/007.png",
+          "emoji": "⬜",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/008.png",
+          "emoji": "➖",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/009.png",
+          "emoji": "🔘",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/010.png",
+          "emoji": "⚪",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/011.png",
+          "emoji": "✅",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/012.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/013.png",
+          "emoji": "⬜",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/014.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/015.png",
+          "emoji": "✅",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/016.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/017.png",
+          "emoji": "⬜",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/018.png",
+          "emoji": "▫️",
+          "format": "static"
+        }
+      ],
+      "parts": [
+        {
+          "name": "stars/amber",
+          "kind": "control",
+          "style": "stars",
+          "color": "amber",
+          "pieces": {
+            "full": 0,
+            "half": 1,
+            "empty": 2
+          },
+          "set": "s1"
+        },
+        {
+          "name": "checks/blue",
+          "kind": "control",
+          "style": "checks",
+          "color": "blue",
+          "pieces": {
+            "on": 3,
+            "off": 4,
+            "mixed": 5
+          },
+          "set": "s1"
+        },
+        {
+          "name": "checks/green",
+          "kind": "control",
+          "style": "checks",
+          "color": "green",
+          "pieces": {
+            "on": 6,
+            "off": 7,
+            "mixed": 8
+          },
+          "set": "s1"
+        },
+        {
+          "name": "radios/blue",
+          "kind": "control",
+          "style": "radios",
+          "color": "blue",
+          "pieces": {
+            "on": 9,
+            "off": 10
+          },
+          "set": "s1"
+        },
+        {
+          "name": "toggles/blue",
+          "kind": "control",
+          "style": "toggles",
+          "color": "blue",
+          "pieces": {
+            "on.l": 11,
+            "on.r": 12,
+            "off.l": 13,
+            "off.r": 14
+          },
+          "set": "s1"
+        },
+        {
+          "name": "toggles/green",
+          "kind": "control",
+          "style": "toggles",
+          "color": "green",
+          "pieces": {
+            "on.l": 15,
+            "on.r": 16,
+            "off.l": 17,
+            "off.r": 18
+          },
+          "set": "s1"
+        }
+      ]
+    },
+    {
+      "key": "s2",
+      "adaptive": true,
+      "title": "Stars, checks, switches via @hlixli · text colour",
+      "tiles": [
+        {
+          "file": "tiles/s2/000.png",
+          "emoji": "⭐",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/001.png",
+          "emoji": "✨",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/002.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/003.png",
+          "emoji": "✅",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/004.png",
+          "emoji": "⬜",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/005.png",
+          "emoji": "➖",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/006.png",
+          "emoji": "🔘",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/007.png",
+          "emoji": "⚪",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/008.png",
+          "emoji": "✅",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/009.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/010.png",
+          "emoji": "⬜",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/011.png",
+          "emoji": "▫️",
+          "format": "static"
+        }
+      ],
+      "parts": [
+        {
+          "name": "stars/adaptive",
+          "kind": "control",
+          "style": "stars",
+          "color": "adaptive",
+          "pieces": {
+            "full": 0,
+            "half": 1,
+            "empty": 2
+          },
+          "set": "s2"
+        },
+        {
+          "name": "checks/adaptive",
+          "kind": "control",
+          "style": "checks",
+          "color": "adaptive",
+          "pieces": {
+            "on": 3,
+            "off": 4,
+            "mixed": 5
+          },
+          "set": "s2"
+        },
+        {
+          "name": "radios/adaptive",
+          "kind": "control",
+          "style": "radios",
+          "color": "adaptive",
+          "pieces": {
+            "on": 6,
+            "off": 7
+          },
+          "set": "s2"
+        },
+        {
+          "name": "toggles/adaptive",
+          "kind": "control",
+          "style": "toggles",
+          "color": "adaptive",
+          "pieces": {
+            "on.l": 8,
+            "on.r": 9,
+            "off.l": 10,
+            "off.r": 11
+          },
+          "set": "s2"
+        }
+      ]
+    }
+  ]
+}

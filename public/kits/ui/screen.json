@@ -1,0 +1,90 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Agent plan: what the credits buy",
+ "kind": "result",
+ "kit": "ui",
+ "about": "The reference post rebuilt with the UI kit: 2x2 icons beside a title and a value bar, a linked title, an italic note, a working state with a spinner, a progress bar, a divider and an inline glyph.",
+ "blocks": [
+  {
+   "type": "item",
+   "icon": "terminal",
+   "plate": "black",
+   "title": "PR: 5 files, 10 tests",
+   "bar": {
+    "style": "value",
+    "color": "blue",
+    "value": 1500,
+    "max": 2000,
+    "width": 6
+   },
+   "subtitle": "~1 500"
+  },
+  {
+   "type": "item",
+   "icon": "trend-up",
+   "plate": "black",
+   "title": "A big task",
+   "bar": {
+    "style": "value",
+    "color": "blue",
+    "value": 2000,
+    "max": 2000,
+    "width": 6
+   },
+   "subtitle": "2 000"
+  },
+  {
+   "type": "text",
+   "text": "The $100 plan gives 40 000 credits: 80–400 tasks",
+   "italic": true
+  },
+  {
+   "type": "item",
+   "icon": "globe",
+   "plate": "white",
+   "title": "In the browser",
+   "url": "https://example.com",
+   "subtitle": "or the app"
+  },
+  {
+   "type": "item",
+   "icon": "loader-spin",
+   "plate": "black",
+   "title": "Working",
+   "bar": {
+    "style": "segments",
+    "color": "green",
+    "value": 0.6,
+    "width": 5
+   },
+   "subtitle": "step 3 of 5"
+  },
+  {
+   "type": "bar",
+   "style": "progress",
+   "color": "blue",
+   "value": 0.62,
+   "width": 8,
+   "label": "62%"
+  },
+  {
+   "type": "divider",
+   "width": 8
+  },
+  {
+   "type": "inline",
+   "icon": "bolt",
+   "text": "Out of credits: paused",
+   "bold": true
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "id": "plans",
+    "label": "Compare plans",
+    "style": "primary"
+   }
+  ]
+ ]
+}
