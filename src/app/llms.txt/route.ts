@@ -1,7 +1,7 @@
 import { MCP_RESPONSE_MAX, RATE_LIMITS } from "@/lib/emoji-api-contract";
 import { catalogExport } from "@/lib/emoji-export";
 import { catalogVersion, facetCodes } from "@/lib/emoji-facets";
-import { EMOJI_API_DOCS_PATH, EMOJI_EXPORT_PATH, EMOJI_GUIDE_PATH, EMOJI_LIBRARY_PATH, EMOJI_MCP_PATH, EMOJI_MOSAIC_PATH, EMOJI_OPENAPI_PATH } from "@/lib/emoji-links";
+import { EMOJI_API_DOCS_PATH, EMOJI_EXPORT_PATH, EMOJI_GUIDE_PATH, EMOJI_KITS_PATH, EMOJI_LIBRARY_PATH, EMOJI_MCP_PATH, EMOJI_MOSAIC_PATH, EMOJI_OPENAPI_PATH } from "@/lib/emoji-links";
 import { siteUrl } from "@/lib/site-url";
 import skillDocs from "@/content/agents-llms.txt";
 
@@ -23,6 +23,7 @@ export function GET() {
     `- [Custom emoji guide](${origin}${EMOJI_GUIDE_PATH}): Example sendMessage payloads for a message and an inline keyboard.`,
     `- [Pack catalog](${origin}${EMOJI_LIBRARY_PATH}): Search packs and browse their canonical pages.`,
     `- [Emoji mosaic maker](${origin}${EMOJI_MOSAIC_PATH}): Cut a video, GIF or picture into 100x100 custom emoji tiles in the browser; the ZIP feeds the skill's tgui.py mosaic publish.`,
+    `- [Emoji kits](${origin}${EMOJI_KITS_PATH}): Premium emoji packs made as interface parts by the skill's tgui.py kit (2x2 icons, quarter-step bars, dividers, inline glyphs, animated icons), each part on light and dark bubbles, with add links once published.`,
     `- [Библиотека премиум эмодзи (русский)](${origin}/emoji/ru) · [Бібліотека преміум емодзі (українська)](${origin}/emoji/uk)`,
     "",
     "## Make a picture out of Telegram premium emoji",

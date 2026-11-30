@@ -1,0 +1,2618 @@
+{
+  "schema": "tg-emoji-kit/v1",
+  "title": "Work, apps & shopping logos via @hlixli",
+  "seam": 0.11,
+  "preset": "starter",
+  "picker_columns": 8,
+  "library": {
+    "name": "simple-icons",
+    "title": "Simple Icons (brand logos)",
+    "license": "CC0-1.0"
+  },
+  "plates": {
+    "brand": {
+      "fill": "brand",
+      "glyph": "auto"
+    }
+  },
+  "made": "2026-11-30",
+  "made_by": "telegram-bot-ui emoji_kit.py",
+  "sets": [
+    {
+      "key": "s1",
+      "adaptive": false,
+      "title": "Work, apps & shopping logos 1 via @hlixli",
+      "tiles": [
+        {
+          "file": "tiles/s1/000.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/001.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/002.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/003.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/004.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/005.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/006.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/007.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/008.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/009.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/010.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/011.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/012.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/013.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/014.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/015.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/016.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/017.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/018.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/019.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/020.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/021.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/022.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/023.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/024.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/025.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/026.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/027.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/028.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/029.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/030.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/031.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/032.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/033.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/034.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/035.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/036.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/037.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/038.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/039.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/040.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/041.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/042.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/043.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/044.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/045.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/046.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/047.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/048.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/049.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/050.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/051.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/052.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/053.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/054.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/055.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/056.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/057.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/058.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/059.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/060.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/061.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/062.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/063.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/064.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/065.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/066.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/067.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/068.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/069.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/070.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/071.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/072.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/073.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/074.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/075.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/076.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/077.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/078.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/079.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/080.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/081.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/082.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/083.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/084.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/085.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/086.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/087.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/088.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/089.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/090.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/091.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/092.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/093.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/094.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/095.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/096.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/097.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/098.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/099.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/100.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/101.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/102.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/103.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/104.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/105.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/106.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/107.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/108.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/109.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/110.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/111.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/112.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/113.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/114.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/115.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/116.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/117.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/118.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/119.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/120.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/121.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/122.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/123.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/124.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/125.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/126.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/127.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/128.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/129.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/130.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/131.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/132.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/133.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/134.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/135.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/136.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/137.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/138.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/139.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/140.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/141.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/142.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/143.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/144.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/145.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/146.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/147.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/148.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/149.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/150.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/151.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/152.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/153.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/154.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/155.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/156.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/157.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/158.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/159.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/160.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/161.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/162.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/163.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/164.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/165.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/166.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/167.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/168.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/169.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/170.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/171.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/172.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/173.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/174.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/175.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/176.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/177.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/178.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/179.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/180.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/181.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/182.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/183.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/184.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/185.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/186.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/187.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/188.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/189.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/190.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/191.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/192.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/193.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/194.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/195.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/196.png",
+          "emoji": "🗂️",
+          "format": "static"
+        }
+      ],
+      "parts": [
+        {
+          "name": "cover",
+          "kind": "cover",
+          "glyph": "notion",
+          "plate": "brand",
+          "set": "s1",
+          "tiles": [
+            196
+          ]
+        },
+        {
+          "name": "notion",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            0,
+            1,
+            8,
+            9
+          ]
+        },
+        {
+          "name": "figma",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            2,
+            3,
+            10,
+            11
+          ]
+        },
+        {
+          "name": "trello",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            4,
+            5,
+            12,
+            13
+          ]
+        },
+        {
+          "name": "jira",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            6,
+            7,
+            14,
+            15
+          ]
+        },
+        {
+          "name": "confluence",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            16,
+            17,
+            24,
+            25
+          ]
+        },
+        {
+          "name": "asana",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            18,
+            19,
+            26,
+            27
+          ]
+        },
+        {
+          "name": "linear",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            20,
+            21,
+            28,
+            29
+          ]
+        },
+        {
+          "name": "miro",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            22,
+            23,
+            30,
+            31
+          ]
+        },
+        {
+          "name": "googledrive",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            32,
+            33,
+            40,
+            41
+          ]
+        },
+        {
+          "name": "googledocs",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            34,
+            35,
+            42,
+            43
+          ]
+        },
+        {
+          "name": "googlesheets",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            36,
+            37,
+            44,
+            45
+          ]
+        },
+        {
+          "name": "dropbox",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            38,
+            39,
+            46,
+            47
+          ]
+        },
+        {
+          "name": "zoom",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            48,
+            49,
+            56,
+            57
+          ]
+        },
+        {
+          "name": "googlemeet",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            50,
+            51,
+            58,
+            59
+          ]
+        },
+        {
+          "name": "gmail",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            52,
+            53,
+            60,
+            61
+          ]
+        },
+        {
+          "name": "obsidian",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            54,
+            55,
+            62,
+            63
+          ]
+        },
+        {
+          "name": "clickup",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            64,
+            65,
+            72,
+            73
+          ]
+        },
+        {
+          "name": "airtable",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            66,
+            67,
+            74,
+            75
+          ]
+        },
+        {
+          "name": "todoist",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            68,
+            69,
+            76,
+            77
+          ]
+        },
+        {
+          "name": "calendly",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            70,
+            71,
+            78,
+            79
+          ]
+        },
+        {
+          "name": "apple",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            80,
+            81,
+            88,
+            89
+          ]
+        },
+        {
+          "name": "android",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            82,
+            83,
+            90,
+            91
+          ]
+        },
+        {
+          "name": "linux",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            84,
+            85,
+            92,
+            93
+          ]
+        },
+        {
+          "name": "ios",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            86,
+            87,
+            94,
+            95
+          ]
+        },
+        {
+          "name": "macos",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            96,
+            97,
+            104,
+            105
+          ]
+        },
+        {
+          "name": "ubuntu",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            98,
+            99,
+            106,
+            107
+          ]
+        },
+        {
+          "name": "googlechrome",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            100,
+            101,
+            108,
+            109
+          ]
+        },
+        {
+          "name": "firefox",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            102,
+            103,
+            110,
+            111
+          ]
+        },
+        {
+          "name": "safari",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            112,
+            113,
+            120,
+            121
+          ]
+        },
+        {
+          "name": "opera",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            114,
+            115,
+            122,
+            123
+          ]
+        },
+        {
+          "name": "brave",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            116,
+            117,
+            124,
+            125
+          ]
+        },
+        {
+          "name": "spotify",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            118,
+            119,
+            126,
+            127
+          ]
+        },
+        {
+          "name": "netflix",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            128,
+            129,
+            136,
+            137
+          ]
+        },
+        {
+          "name": "applemusic",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            130,
+            131,
+            138,
+            139
+          ]
+        },
+        {
+          "name": "youtubemusic",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            132,
+            133,
+            140,
+            141
+          ]
+        },
+        {
+          "name": "soundcloud",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            134,
+            135,
+            142,
+            143
+          ]
+        },
+        {
+          "name": "steam",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            144,
+            145,
+            152,
+            153
+          ]
+        },
+        {
+          "name": "playstation",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            146,
+            147,
+            154,
+            155
+          ]
+        },
+        {
+          "name": "epicgames",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            148,
+            149,
+            156,
+            157
+          ]
+        },
+        {
+          "name": "hbo",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            150,
+            151,
+            158,
+            159
+          ]
+        },
+        {
+          "name": "kinopoisk",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            160,
+            161,
+            168,
+            169
+          ]
+        },
+        {
+          "name": "shopify",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            162,
+            163,
+            170,
+            171
+          ]
+        },
+        {
+          "name": "ebay",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            164,
+            165,
+            172,
+            173
+          ]
+        },
+        {
+          "name": "aliexpress",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            166,
+            167,
+            174,
+            175
+          ]
+        },
+        {
+          "name": "etsy",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            176,
+            177,
+            184,
+            185
+          ]
+        },
+        {
+          "name": "uber",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            178,
+            179,
+            186,
+            187
+          ]
+        },
+        {
+          "name": "ubereats",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            180,
+            181,
+            188,
+            189
+          ]
+        },
+        {
+          "name": "airbnb",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            182,
+            183,
+            190,
+            191
+          ]
+        },
+        {
+          "name": "bookingdotcom",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s1",
+          "tiles": [
+            192,
+            193,
+            194,
+            195
+          ]
+        }
+      ]
+    },
+    {
+      "key": "s2",
+      "adaptive": false,
+      "title": "Work, apps & shopping logos 2 via @hlixli",
+      "tiles": [
+        {
+          "file": "tiles/s2/000.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/001.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/002.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/003.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/004.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/005.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/006.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/007.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/008.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/009.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/010.png",
+          "emoji": "▫️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/011.png",
+          "emoji": "▫️",
+          "format": "static"
+        }
+      ],
+      "parts": [
+        {
+          "name": "ikea",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            0,
+            1,
+            6,
+            7
+          ]
+        },
+        {
+          "name": "mcdonalds",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            2,
+            3,
+            8,
+            9
+          ]
+        },
+        {
+          "name": "starbucks",
+          "kind": "icon",
+          "plate": "brand",
+          "cells": 2,
+          "source": "simple-icons",
+          "set": "s2",
+          "tiles": [
+            4,
+            5,
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "key": "s3",
+      "adaptive": true,
+      "title": "Work, apps & shopping logos · text colour via @hlixli",
+      "tiles": [
+        {
+          "file": "tiles/s3/000.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/001.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/002.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/003.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/004.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/005.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/006.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/007.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/008.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/009.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/010.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/011.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/012.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/013.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/014.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/015.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/016.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/017.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/018.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/019.png",
+          "emoji": "🗂️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/020.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/021.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/022.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/023.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/024.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/025.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/026.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/027.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/028.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/029.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/030.png",
+          "emoji": "📱",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/031.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/032.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/033.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/034.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/035.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/036.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/037.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/038.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/039.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/040.png",
+          "emoji": "🎵",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/041.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/042.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/043.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/044.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/045.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/046.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/047.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/048.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/049.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/050.png",
+          "emoji": "🛍️",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s3/051.png",
+          "emoji": "🛍️",
+          "format": "static"
+        }
+      ],
+      "parts": [
+        {
+          "name": "notion",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            0
+          ]
+        },
+        {
+          "name": "figma",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            1
+          ]
+        },
+        {
+          "name": "trello",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            2
+          ]
+        },
+        {
+          "name": "jira",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            3
+          ]
+        },
+        {
+          "name": "confluence",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            4
+          ]
+        },
+        {
+          "name": "asana",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            5
+          ]
+        },
+        {
+          "name": "linear",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            6
+          ]
+        },
+        {
+          "name": "miro",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            7
+          ]
+        },
+        {
+          "name": "googledrive",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            8
+          ]
+        },
+        {
+          "name": "googledocs",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            9
+          ]
+        },
+        {
+          "name": "googlesheets",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            10
+          ]
+        },
+        {
+          "name": "dropbox",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            11
+          ]
+        },
+        {
+          "name": "zoom",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            12
+          ]
+        },
+        {
+          "name": "googlemeet",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            13
+          ]
+        },
+        {
+          "name": "gmail",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            14
+          ]
+        },
+        {
+          "name": "obsidian",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            15
+          ]
+        },
+        {
+          "name": "clickup",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            16
+          ]
+        },
+        {
+          "name": "airtable",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            17
+          ]
+        },
+        {
+          "name": "todoist",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            18
+          ]
+        },
+        {
+          "name": "calendly",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            19
+          ]
+        },
+        {
+          "name": "apple",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            20
+          ]
+        },
+        {
+          "name": "android",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            21
+          ]
+        },
+        {
+          "name": "linux",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            22
+          ]
+        },
+        {
+          "name": "ios",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            23
+          ]
+        },
+        {
+          "name": "macos",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            24
+          ]
+        },
+        {
+          "name": "ubuntu",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            25
+          ]
+        },
+        {
+          "name": "googlechrome",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            26
+          ]
+        },
+        {
+          "name": "firefox",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            27
+          ]
+        },
+        {
+          "name": "safari",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            28
+          ]
+        },
+        {
+          "name": "opera",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            29
+          ]
+        },
+        {
+          "name": "brave",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            30
+          ]
+        },
+        {
+          "name": "spotify",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            31
+          ]
+        },
+        {
+          "name": "netflix",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            32
+          ]
+        },
+        {
+          "name": "applemusic",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            33
+          ]
+        },
+        {
+          "name": "youtubemusic",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            34
+          ]
+        },
+        {
+          "name": "soundcloud",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            35
+          ]
+        },
+        {
+          "name": "steam",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            36
+          ]
+        },
+        {
+          "name": "playstation",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            37
+          ]
+        },
+        {
+          "name": "epicgames",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            38
+          ]
+        },
+        {
+          "name": "hbo",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            39
+          ]
+        },
+        {
+          "name": "kinopoisk",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            40
+          ]
+        },
+        {
+          "name": "shopify",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            41
+          ]
+        },
+        {
+          "name": "ebay",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            42
+          ]
+        },
+        {
+          "name": "aliexpress",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            43
+          ]
+        },
+        {
+          "name": "etsy",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            44
+          ]
+        },
+        {
+          "name": "uber",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            45
+          ]
+        },
+        {
+          "name": "ubereats",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            46
+          ]
+        },
+        {
+          "name": "airbnb",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            47
+          ]
+        },
+        {
+          "name": "bookingdotcom",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            48
+          ]
+        },
+        {
+          "name": "ikea",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            49
+          ]
+        },
+        {
+          "name": "mcdonalds",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            50
+          ]
+        },
+        {
+          "name": "starbucks",
+          "kind": "inline",
+          "cells": 1,
+          "source": "simple-icons",
+          "set": "s3",
+          "tiles": [
+            51
+          ]
+        }
+      ]
+    }
+  ],
+  "collections": [
+    "work",
+    "platforms",
+    "media",
+    "shop"
+  ]
+}

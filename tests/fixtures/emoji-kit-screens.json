@@ -1,0 +1,1279 @@
+{
+"brands-life/screen.json": [
+[
+"brands-life/notion@brand#0",
+"brands-life/notion@brand#1",
+"~| ",
+"~|Notion"
+],
+[
+"brands-life/notion@brand#2",
+"brands-life/notion@brand#3",
+"~| ",
+"~|3 new pages"
+],
+[],
+[
+"brands-life/figma@brand#0",
+"brands-life/figma@brand#1",
+"~| ",
+"~|Figma"
+],
+[
+"brands-life/figma@brand#2",
+"brands-life/figma@brand#3",
+"~| ",
+"~|the checkout mock-up is ready for review"
+],
+[],
+[
+"brands-life/jira@brand#0",
+"brands-life/jira@brand#1",
+"~| ",
+"~|Jira"
+],
+[
+"brands-life/jira@brand#2",
+"brands-life/jira@brand#3",
+"~| ",
+"~|7 tasks closed, 2 overdue"
+],
+[],
+[
+"ui/divider/adaptive:rule",
+"ui/divider/adaptive:rule",
+"ui/divider/adaptive:rule",
+"ui/divider/adaptive:rule",
+"ui/divider/adaptive:rule",
+"ui/divider/adaptive:rule",
+"ui/divider/adaptive:rule",
+"ui/divider/adaptive:rule"
+],
+[],
+[
+"ui/clock@inline#0",
+"~| ",
+"~|Next digest tomorrow at 9:00"
+]
+],
+"brands-money-social/screen-checkout.json": [
+[
+"~b|Pro for a month: $12"
+],
+[],
+[
+"brands-money-social/mastercard@brand#0",
+"brands-money-social/mastercard@brand#1",
+"~| ",
+"~|Card •• 4242"
+],
+[
+"brands-money-social/mastercard@brand#2",
+"brands-money-social/mastercard@brand#3",
+"~| ",
+"~|main card"
+],
+[],
+[
+"brands-money-social/applepay@brand#0",
+"brands-money-social/applepay@brand#1",
+"~| ",
+"~|Apple Pay"
+],
+[
+"brands-money-social/applepay@brand#2",
+"brands-money-social/applepay@brand#3",
+"~| ",
+"~|one tap"
+],
+[],
+[
+"brands-money-social/googlepay@brand#0",
+"brands-money-social/googlepay@brand#1",
+"~| ",
+"~|Google Pay"
+],
+[
+"brands-money-social/googlepay@brand#2",
+"brands-money-social/googlepay@brand#3",
+"~| ",
+"~|one tap"
+],
+[],
+[
+"brands-money-social/paypal@brand#0",
+"brands-money-social/paypal@brand#1",
+"~| ",
+"~|PayPal"
+],
+[
+"brands-money-social/paypal@brand#2",
+"brands-money-social/paypal@brand#3",
+"~| ",
+"~|charged in dollars"
+]
+],
+"brands-money-social/screen-rates.json": [
+[
+"brands-money-social/ton@brand#0",
+"brands-money-social/ton@brand#1",
+"~| ",
+"~|TON · $5.42"
+],
+[
+"brands-money-social/ton@brand#2",
+"brands-money-social/ton@brand#3",
+"~| ",
+"charts/spark/green:0-1",
+"charts/spark/green:1-2",
+"charts/spark/green:2-0",
+"charts/spark/green:0-3",
+"charts/spark/green:3-4",
+"charts/spark/green:4-5",
+"~| ",
+"~|+10.6%"
+],
+[],
+[
+"brands-money-social/bitcoin@brand#0",
+"brands-money-social/bitcoin@brand#1",
+"~| ",
+"~|Bitcoin · $91 300"
+],
+[
+"brands-money-social/bitcoin@brand#2",
+"brands-money-social/bitcoin@brand#3",
+"~| ",
+"charts/spark/adaptive:5-4",
+"charts/spark/adaptive:4-3",
+"charts/spark/adaptive:3-3",
+"charts/spark/adaptive:3-1",
+"charts/spark/adaptive:1-1",
+"charts/spark/adaptive:1-0",
+"~| ",
+"~|−4.9%"
+],
+[],
+[
+"brands-money-social/ethereum@brand#0",
+"brands-money-social/ethereum@brand#1",
+"~| ",
+"~|Ethereum · $3 120"
+],
+[
+"brands-money-social/ethereum@brand#2",
+"brands-money-social/ethereum@brand#3",
+"~| ",
+"charts/spark/blue:1-4",
+"charts/spark/blue:4-0",
+"charts/spark/blue:0-3",
+"charts/spark/blue:3-4",
+"charts/spark/blue:4-3",
+"charts/spark/blue:3-5",
+"~| ",
+"~|+2.3%"
+],
+[],
+[
+"~i|Sample figures, not market prices."
+]
+],
+"brands-money-social/screen.json": [
+[
+"brands-money-social/telegram@brand#0",
+"brands-money-social/telegram@brand#1",
+"~| ",
+"~|Channel"
+],
+[
+"brands-money-social/telegram@brand#2",
+"brands-money-social/telegram@brand#3",
+"~| ",
+"ui/value/blue:start",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:end4",
+"~| ",
+"~|48K"
+],
+[],
+[
+"brands-money-social/youtube@brand#0",
+"brands-money-social/youtube@brand#1",
+"~| ",
+"~|YouTube"
+],
+[
+"brands-money-social/youtube@brand#2",
+"brands-money-social/youtube@brand#3",
+"~| ",
+"ui/value/blue:start",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:end4",
+"~| ",
+"~|31K"
+],
+[],
+[
+"brands-money-social/tiktok@brand#0",
+"brands-money-social/tiktok@brand#1",
+"~| ",
+"~|TikTok"
+],
+[
+"brands-money-social/tiktok@brand#2",
+"brands-money-social/tiktok@brand#3",
+"~| ",
+"ui/value/blue:start",
+"ui/value/blue:end2",
+"~| ",
+"~|12K"
+],
+[],
+[
+"brands-money-social/discord@brand#0",
+"brands-money-social/discord@brand#1",
+"~| ",
+"~|Discord"
+],
+[
+"brands-money-social/discord@brand#2",
+"brands-money-social/discord@brand#3",
+"~| ",
+"ui/value/blue:solo2",
+"~| ",
+"~|4K"
+]
+],
+"brands-tech/screen-models.json": [
+[
+"~b|Pick a model for this chat"
+],
+[],
+[
+"brands-tech/claude@brand#0",
+"brands-tech/claude@brand#1",
+"~| ",
+"~|Claude"
+],
+[
+"brands-tech/claude@brand#2",
+"brands-tech/claude@brand#3",
+"~| ",
+"~|Anthropic"
+],
+[],
+[
+"brands-tech/googlegemini@brand#0",
+"brands-tech/googlegemini@brand#1",
+"~| ",
+"~|Gemini"
+],
+[
+"brands-tech/googlegemini@brand#2",
+"brands-tech/googlegemini@brand#3",
+"~| ",
+"~|Google"
+],
+[],
+[
+"brands-tech/mistralai@brand#0",
+"brands-tech/mistralai@brand#1",
+"~| ",
+"~|Mistral"
+],
+[
+"brands-tech/mistralai@brand#2",
+"brands-tech/mistralai@brand#3",
+"~| ",
+"~|Mistral AI"
+],
+[],
+[
+"brands-tech/deepseek@brand#0",
+"brands-tech/deepseek@brand#1",
+"~| ",
+"~|DeepSeek"
+],
+[
+"brands-tech/deepseek@brand#2",
+"brands-tech/deepseek@brand#3",
+"~| ",
+"~|DeepSeek"
+]
+],
+"brands-tech/screen.json": [
+[
+"brands-tech/github@brand#0",
+"brands-tech/github@brand#1",
+"~| ",
+"~|Tests"
+],
+[
+"brands-tech/github@brand#2",
+"brands-tech/github@brand#3",
+"~| ",
+"ui/progress/blue:start.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:end.q4",
+"~| ",
+"~|128 of 128"
+],
+[],
+[
+"brands-tech/docker@brand#0",
+"brands-tech/docker@brand#1",
+"~| ",
+"~|Image"
+],
+[
+"brands-tech/docker@brand#2",
+"brands-tech/docker@brand#3",
+"~| ",
+"ui/progress/blue:start.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:end.q4",
+"~| ",
+"~|412 MB"
+],
+[],
+[
+"brands-tech/vercel@brand#0",
+"brands-tech/vercel@brand#1",
+"~| ",
+"~|Rollout"
+],
+[
+"brands-tech/vercel@brand#2",
+"brands-tech/vercel@brand#3",
+"~| ",
+"live/progress-live/blue:start.full",
+"live/progress-live/blue:mid.full",
+"live/progress-live/blue:mid.q3",
+"live/progress-live/blue:mid.empty",
+"live/progress-live/blue:end.empty",
+"~| ",
+"~|55%"
+],
+[],
+[
+"brands-tech/cloudflare@brand#0",
+"brands-tech/cloudflare@brand#1",
+"~| ",
+"~|Cache purge"
+],
+[
+"brands-tech/cloudflare@brand#2",
+"brands-tech/cloudflare@brand#3",
+"~| ",
+"~|waits for the rollout"
+]
+],
+"charts/screen-server.json": [
+[
+"~b|srv-1 · updated 14:05"
+],
+[
+"charts/ring/green:r2",
+"~| ",
+"~|CPU · 25%"
+],
+[
+"charts/ring/blue:r5",
+"~| ",
+"~|Disk · 318 of 512 GB"
+],
+[
+"charts/ring/amber:r7",
+"~| ",
+"~|Memory · 86%"
+],
+[],
+[
+"charts/spark/adaptive:0-1",
+"charts/spark/adaptive:1-1",
+"charts/spark/adaptive:1-3",
+"charts/spark/adaptive:3-3",
+"charts/spark/adaptive:3-3",
+"charts/spark/adaptive:3-2",
+"charts/spark/adaptive:2-5",
+"~| ",
+"~|memory, 8 hours"
+]
+],
+"charts/screen.json": [
+[
+"~b|Revenue this week"
+],
+[
+"digits/digits/black:dollar.t",
+"digits/digits/black:1.t",
+"digits/digits/black:8.t",
+"digits/digits/black:4.t",
+"~| ",
+"digits/digits/black:5.t",
+"digits/digits/black:2.t",
+"digits/digits/black:0.t"
+],
+[
+"digits/digits/black:dollar.b",
+"digits/digits/black:1.b",
+"digits/digits/black:8.b",
+"digits/digits/black:4.b",
+"~| ",
+"digits/digits/black:5.b",
+"digits/digits/black:2.b",
+"digits/digits/black:0.b",
+"~| ",
+"~|25–30 November"
+],
+[],
+[
+"charts/columns/blue:h5",
+"charts/columns/blue:h5",
+"charts/columns/blue:h4",
+"charts/columns/blue:h7",
+"charts/columns/blue:h6",
+"charts/columns/blue:h8",
+"charts/columns/blue:h6",
+"~| ",
+"~|Mon – Sun"
+],
+[
+"charts/delta/blue:up",
+"~| ",
+"~|+12% on last week"
+]
+],
+"controls/screen-checklist.json": [
+[
+"ui/segments/green:on",
+"ui/segments/green:on",
+"ui/segments/green:on",
+"ui/segments/green:off",
+"ui/segments/green:off",
+"ui/segments/green:off",
+"~| ",
+"~|3 of 6"
+],
+[],
+[
+"controls/checks/green:on",
+"~| ",
+"~s|Domain and HTTPS"
+],
+[
+"controls/checks/green:on",
+"~| ",
+"~s|Payments with Stars"
+],
+[
+"controls/checks/green:on",
+"~| ",
+"~s|Copy in three languages"
+],
+[
+"controls/checks/green:mixed",
+"~| ",
+"~|Tested on phones",
+"~| ",
+"~i|iOS done"
+],
+[
+"controls/checks/green:off",
+"~| ",
+"~|Channel and announcement"
+],
+[
+"controls/checks/green:off",
+"~| ",
+"~|Support in the chat"
+]
+],
+"controls/screen-quiz.json": [
+[
+"~b|What reaches a thousand subscribers fastest?"
+],
+[
+"controls/radios/adaptive:off",
+"~| ",
+"~|Messages one by one"
+],
+[
+"controls/radios/adaptive:on",
+"~| ",
+"~|A channel post"
+],
+[
+"controls/radios/adaptive:off",
+"~| ",
+"~|A post in a group"
+],
+[],
+[
+"controls/stars/adaptive:full",
+"controls/stars/adaptive:full",
+"controls/stars/adaptive:full",
+"controls/stars/adaptive:empty",
+"controls/stars/adaptive:empty",
+"~| ",
+"~|difficulty"
+]
+],
+"controls/screen-settings.json": [
+[
+"~b|Notifications"
+],
+[
+"controls/toggles/blue:on.l",
+"controls/toggles/blue:on.r",
+"~| ",
+"~|New orders"
+],
+[
+"controls/toggles/blue:on.l",
+"controls/toggles/blue:on.r",
+"~| ",
+"~|Buyer messages"
+],
+[
+"controls/toggles/blue:off.l",
+"controls/toggles/blue:off.r",
+"~| ",
+"~|Sound at night"
+],
+[
+"controls/toggles/blue:off.l",
+"controls/toggles/blue:off.r",
+"~| ",
+"~|Weekly report"
+],
+[],
+[
+"~b|How often to send the summary"
+],
+[
+"controls/radios/blue:off",
+"~| ",
+"~|Right away"
+],
+[
+"controls/radios/blue:on",
+"~| ",
+"~|Once a day"
+],
+[
+"controls/radios/blue:off",
+"~| ",
+"~|Once a week"
+]
+],
+"controls/screen.json": [
+[
+"ui/gift@black#0",
+"ui/gift@black#1",
+"~| ",
+"~|Coffee set"
+],
+[
+"ui/gift@black#2",
+"ui/gift@black#3",
+"~| ",
+"controls/stars/amber:full",
+"controls/stars/amber:full",
+"controls/stars/amber:full",
+"controls/stars/amber:full",
+"controls/stars/amber:half",
+"~| ",
+"~|4.5 · 1 240"
+],
+[],
+[
+"ui/value/blue:start",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:end4",
+"~| ",
+"~|5 · 62%"
+],
+[
+"ui/value/adaptive:start",
+"ui/value/adaptive:end4",
+"~| ",
+"~|4 · 21%"
+],
+[
+"ui/value/adaptive:solo3",
+"~| ",
+"~|3 · 9%"
+],
+[
+"ui/value/adaptive:solo2",
+"~| ",
+"~|2 · 5%"
+],
+[
+"ui/value/adaptive:solo1",
+"~| ",
+"~|1 · 3%"
+],
+[],
+[
+"~i|You bought it on 12 November. How do you like it?"
+]
+],
+"digits/screen-score.json": [
+[
+"digits/digits/blue:2.t",
+"digits/digits/blue:colon.t",
+"digits/digits/blue:1.t",
+"~| ",
+"~b|North — South"
+],
+[
+"digits/digits/blue:2.b",
+"digits/digits/blue:colon.b",
+"digits/digits/blue:1.b",
+"~| ",
+"~|78th minute"
+],
+[],
+[
+"~i|Goal! North take the lead."
+]
+],
+"digits/screen.json": [
+[
+"~b|Sales open in"
+],
+[
+"digits/digits/white:0.t",
+"digits/digits/white:3.t",
+"digits/digits/white:colon.t",
+"digits/digits/white:1.t",
+"digits/digits/white:4.t",
+"digits/digits/white:colon.t",
+"digits/digits/white:2.t",
+"digits/digits/white:7.t"
+],
+[
+"digits/digits/white:0.b",
+"digits/digits/white:3.b",
+"digits/digits/white:colon.b",
+"digits/digits/white:1.b",
+"digits/digits/white:4.b",
+"digits/digits/white:colon.b",
+"digits/digits/white:2.b",
+"digits/digits/white:7.b"
+],
+[],
+[
+"digits/digits/none:1.t",
+"digits/digits/none:dot.t",
+"digits/digits/none:1.t",
+"digits/digits/none:2.t",
+"~| ",
+"~b|at 12:00 UTC"
+],
+[
+"digits/digits/none:1.b",
+"digits/digits/none:dot.b",
+"digits/digits/none:1.b",
+"digits/digits/none:2.b",
+"~| ",
+"~|Monday"
+]
+],
+"live/screen-level.json": [
+[
+"ui/progress/blue:start.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.q1",
+"ui/progress/blue:end.empty",
+"~| ",
+"~|2 340 / 3 000 XP"
+],
+[],
+[
+"live/heart-beat@black#0",
+"live/heart-beat@black#1",
+"~| ",
+"~|A 12-day streak"
+],
+[
+"live/heart-beat@black#2",
+"live/heart-beat@black#3",
+"~| ",
+"~|keep it going"
+],
+[],
+[
+"ui/sparkles@black#0",
+"ui/sparkles@black#1",
+"~| ",
+"~|Accuracy"
+],
+[
+"ui/sparkles@black#2",
+"ui/sparkles@black#3",
+"~| ",
+"ui/value/adaptive:start",
+"ui/value/adaptive:mid",
+"ui/value/adaptive:mid",
+"ui/value/adaptive:mid",
+"ui/value/adaptive:end1",
+"~| ",
+"~|87%"
+],
+[],
+[
+"ui/clock@black#0",
+"ui/clock@black#1",
+"~| ",
+"~|Time played"
+],
+[
+"ui/clock@black#2",
+"ui/clock@black#3",
+"~| ",
+"ui/value/adaptive:start",
+"ui/value/adaptive:end2",
+"~| ",
+"~|31 h"
+]
+],
+"live/screen.json": [
+[
+"live/loader-spin@black#0",
+"live/loader-spin@black#1",
+"~| ",
+"~|Writing payment tests"
+],
+[
+"live/loader-spin@black#2",
+"live/loader-spin@black#3",
+"~| ",
+"live/segments-live/green:on",
+"live/segments-live/green:on",
+"live/segments-live/green:on",
+"live/segments-live/green:live",
+"live/segments-live/green:off",
+"~| ",
+"~|step 3 of 5"
+],
+[],
+[
+"live/settings-spin@black#0",
+"live/settings-spin@black#1",
+"~| ",
+"~|Building the image"
+],
+[
+"live/settings-spin@black#2",
+"live/settings-spin@black#3",
+"~| ",
+"live/stripes/blue:start",
+"live/stripes/blue:mid",
+"live/stripes/blue:mid",
+"live/stripes/blue:mid",
+"live/stripes/blue:end",
+"~| ",
+"~|running"
+],
+[],
+[
+"live/check-draw@black#0",
+"live/check-draw@black#1",
+"~| ",
+"~|Linter"
+],
+[
+"live/check-draw@black#2",
+"live/check-draw@black#3",
+"~| ",
+"~|no warnings"
+],
+[],
+[
+"~i|I will update this message when I am done."
+]
+],
+"status/screen-order.json": [
+[
+"ui/progress/blue:start.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.q4",
+"ui/progress/blue:mid.empty",
+"ui/progress/blue:mid.empty",
+"ui/progress/blue:end.empty",
+"~| ",
+"~|62% of the way"
+],
+[],
+[
+"status/check@green#0",
+"status/check@green#1",
+"~| ",
+"~|Paid"
+],
+[
+"status/check@green#2",
+"status/check@green#3",
+"~| ",
+"~|today, 09:12"
+],
+[],
+[
+"status/clock@amber#0",
+"status/clock@amber#1",
+"~| ",
+"~|On the way"
+],
+[
+"status/clock@amber#2",
+"status/clock@amber#3",
+"~| ",
+"~|the courier arrives by 18:00"
+],
+[],
+[
+"status/info@blue#0",
+"status/info@blue#1",
+"~| ",
+"~|Handover"
+],
+[
+"status/info@blue#2",
+"status/info@blue#3",
+"~| ",
+"~|with the code from the text message"
+]
+],
+"status/screen.json": [
+[
+"status/check@green#0",
+"status/check@green#1",
+"~| ",
+"~|API"
+],
+[
+"status/check@green#2",
+"status/check@green#3",
+"~| ",
+"~|up · 99.98% this month"
+],
+[],
+[
+"status/alert@amber#0",
+"status/alert@amber#1",
+"~| ",
+"~|Job queue"
+],
+[
+"status/alert@amber#2",
+"status/alert@amber#3",
+"~| ",
+"~|about 2 minutes behind"
+],
+[],
+[
+"status/x@red#0",
+"status/x@red#1",
+"~| ",
+"~|Mail is down"
+],
+[
+"status/x@red#2",
+"status/x@red#3",
+"~| ",
+"live/stripes/blue:start",
+"live/stripes/blue:mid",
+"live/stripes/blue:mid",
+"live/stripes/blue:end",
+"~| ",
+"~|since 13:40"
+],
+[],
+[
+"~i|We are on it and will post here when it is fixed."
+]
+],
+"ui/screen-onboarding.json": [
+[
+"ui/segments/green:on",
+"ui/segments/green:on",
+"ui/segments/green:on",
+"ui/segments/green:off",
+"ui/segments/green:off",
+"ui/segments/green:off",
+"ui/segments/green:off",
+"ui/segments/green:off",
+"~| ",
+"~|step 2 of 4"
+],
+[],
+[
+"ui/user@white#0",
+"ui/user@white#1",
+"~| ",
+"~|Profile"
+],
+[
+"ui/user@white#2",
+"ui/user@white#3",
+"~| ",
+"~|done"
+],
+[],
+[
+"ui/bell@black#0",
+"ui/bell@black#1",
+"~| ",
+"~b|Notifications"
+],
+[
+"ui/bell@black#2",
+"ui/bell@black#3",
+"~| ",
+"~|now: pick what to hear about"
+],
+[],
+[
+"ui/lock@white#0",
+"ui/lock@white#1",
+"~| ",
+"~|Security"
+],
+[
+"ui/lock@white#2",
+"ui/lock@white#3",
+"~| ",
+"~|next"
+],
+[],
+[
+"ui/gift@white#0",
+"ui/gift@white#1",
+"~| ",
+"~|Setup bonus"
+],
+[
+"ui/gift@white#2",
+"ui/gift@white#3",
+"~| ",
+"~|at the end"
+]
+],
+"ui/screen-poll.json": [
+[
+"~b|Which screen should we build next? 1 240 votes"
+],
+[],
+[
+"ui/chart-bar@black#0",
+"ui/chart-bar@black#1",
+"~| ",
+"~b|Sales dashboard"
+],
+[
+"ui/chart-bar@black#2",
+"ui/chart-bar@black#3",
+"~| ",
+"ui/value/blue:start",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:end4",
+"~| ",
+"~|46%"
+],
+[],
+[
+"ui/chat@white#0",
+"ui/chat@white#1",
+"~| ",
+"~|Support chat"
+],
+[
+"ui/chat@white#2",
+"ui/chat@white#3",
+"~| ",
+"ui/value/adaptive:start",
+"ui/value/adaptive:mid",
+"ui/value/adaptive:mid",
+"ui/value/adaptive:end4",
+"~| ",
+"~|31%"
+],
+[],
+[
+"ui/cart@white#0",
+"ui/cart@white#1",
+"~| ",
+"~|Cart"
+],
+[
+"ui/cart@white#2",
+"ui/cart@white#3",
+"~| ",
+"ui/value/adaptive:start",
+"ui/value/adaptive:mid",
+"ui/value/adaptive:end4",
+"~| ",
+"~|23%"
+]
+],
+"ui/screen.json": [
+[
+"ui/terminal@black#0",
+"ui/terminal@black#1",
+"~| ",
+"~|PR: 5 files, 10 tests"
+],
+[
+"ui/terminal@black#2",
+"ui/terminal@black#3",
+"~| ",
+"ui/value/blue:start",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:end2",
+"~| ",
+"~|~1 500"
+],
+[],
+[
+"ui/trend-up@black#0",
+"ui/trend-up@black#1",
+"~| ",
+"~|A big task"
+],
+[
+"ui/trend-up@black#2",
+"ui/trend-up@black#3",
+"~| ",
+"ui/value/blue:start",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:mid",
+"ui/value/blue:end4",
+"~| ",
+"~|2 000"
+],
+[],
+[
+"~i|The $100 plan gives 40 000 credits: 80–400 tasks"
+],
+[],
+[
+"ui/globe@white#0",
+"ui/globe@white#1",
+"~| ",
+"~u|In the browser"
+],
+[
+"ui/globe@white#2",
+"ui/globe@white#3",
+"~| ",
+"~|or the app"
+],
+[],
+[
+"ui/loader-spin@black#0",
+"ui/loader-spin@black#1",
+"~| ",
+"~|Working"
+],
+[
+"ui/loader-spin@black#2",
+"ui/loader-spin@black#3",
+"~| ",
+"ui/segments/green:on",
+"ui/segments/green:on",
+"ui/segments/green:on",
+"ui/segments/green:off",
+"ui/segments/green:off",
+"~| ",
+"~|step 3 of 5"
+],
+[],
+[
+"ui/progress/blue:start.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.full",
+"ui/progress/blue:mid.q4",
+"ui/progress/blue:mid.empty",
+"ui/progress/blue:mid.empty",
+"ui/progress/blue:end.empty",
+"~| ",
+"~|62%"
+],
+[],
+[
+"ui/divider/adaptive:rule",
+"ui/divider/adaptive:rule",
+"ui/divider/adaptive:rule",
+"ui/divider/adaptive:rule",
+"ui/divider/adaptive:rule",
+"ui/divider/adaptive:rule",
+"ui/divider/adaptive:rule",
+"ui/divider/adaptive:rule"
+],
+[],
+[
+"ui/bolt@inline#0",
+"~| ",
+"~b|Out of credits: paused"
+]
+],
+"_showcase/order-after.json": [
+[
+"~b|Order 4821"
+],
+[],
+[
+"status/check@green#0",
+"status/check@green#1",
+"~| ",
+"~|Paid"
+],
+[
+"status/check@green#2",
+"status/check@green#3",
+"~| ",
+"~|today, 09:12"
+],
+[],
+[
+"status/clock@amber#0",
+"status/clock@amber#1",
+"~| ",
+"~|On the way"
+],
+[
+"status/clock@amber#2",
+"status/clock@amber#3",
+"~| ",
+"~|courier by 18:00"
+],
+[],
+[
+"charts/ring/blue:r5",
+"~| ",
+"~|62% of the way delivered"
+],
+[],
+[
+"digits/digits/black:dollar.t",
+"digits/digits/black:4.t",
+"digits/digits/black:9.t",
+"digits/digits/black:dot.t",
+"digits/digits/black:9.t",
+"digits/digits/black:0.t"
+],
+[
+"digits/digits/black:dollar.b",
+"digits/digits/black:4.b",
+"digits/digits/black:9.b",
+"digits/digits/black:dot.b",
+"digits/digits/black:9.b",
+"digits/digits/black:0.b",
+"~| ",
+"~|Total"
+],
+[
+"~|Shop rating"
+],
+[
+"controls/stars/amber:full",
+"controls/stars/amber:full",
+"controls/stars/amber:full",
+"controls/stars/amber:full",
+"controls/stars/amber:half",
+"~| ",
+"~|4.7"
+],
+[],
+[
+"controls/toggles/blue:on.l",
+"controls/toggles/blue:on.r",
+"~| ",
+"~|Delivery notifications"
+],
+[
+"controls/toggles/blue:off.l",
+"controls/toggles/blue:off.r",
+"~| ",
+"~|Courier call"
+],
+[],
+[
+"ui/box@black#0",
+"ui/box@black#1",
+"~| ",
+"~|Parcel"
+],
+[
+"ui/box@black#2",
+"ui/box@black#3",
+"~| ",
+"~|handed over for delivery"
+]
+],
+"_showcase/order-before.json": [
+[
+"~b|Order 4821"
+],
+[],
+[
+"~|✅ Paid — today, 09:12"
+],
+[
+"~|⏳ On the way — courier by 18:00"
+],
+[],
+[
+"~|62% of the way delivered"
+],
+[],
+[
+"~b|Total: $49.90"
+],
+[
+"~|Shop rating: 4.7 of 5"
+],
+[],
+[
+"~|Delivery notifications: on"
+],
+[
+"~|Courier call: off"
+],
+[],
+[
+"~|📦 Parcel"
+],
+[
+"~|handed over for delivery"
+]
+]
+}
