@@ -81,21 +81,19 @@ function Facts({ view }: { view: View }) {
 function AddPanel({ view }: { view: View }) {
   const published = view.packs.filter((p) => p.link);
   return (
-    <section aria-labelledby="add-title" className="kit-panel rounded-2xl p-4 sm:p-5">
-      <h2 id="add-title" className="text-[17px] font-semibold">Add to Telegram</h2>
-      <p className="tg-hint mt-1 text-[14px] leading-snug">
-        {published.length
-          ? view.packs.length > 1
-            ? `This kit is ${view.packs.length} emoji sets. Each opens in Telegram; add the ones you need.`
-            : "The kit is one emoji set; it opens in Telegram."
-          : "This kit is not on Telegram yet. Make it with the telegram-bot-ui skill and publish it with your own bot."}
-      </p>
-      <ul className="tg-sep mt-3">
+    <section aria-labelledby="add-title" className="kit-panel rounded-2xl px-4 py-2 sm:px-5">
+      <h2 id="add-title" className="sr-only">Add to Telegram</h2>
+      {!published.length ? (
+        <p className="tg-hint py-2 text-[14px] leading-snug">
+          This kit is not on Telegram yet. Make it with the telegram-bot-ui skill and publish it with your own bot.
+        </p>
+      ) : null}
+      <ul className="tg-sep">
         {view.packs.map((p) => (
-          <li key={p.key} className="flex min-h-14 items-center gap-3 py-2.5">
+          <li key={p.key} className="flex min-h-14 items-center gap-3 py-2">
             <div className="min-w-0 flex-1">
               <p className="text-[14px] leading-snug font-medium break-words">{p.adaptive ? "Text-colour set" : view.packs.length > 1 ? `Set ${p.key.replace(/^s/, "")}` : "Emoji set"}</p>
-              <p className="tg-hint text-[13px] leading-snug">{p.count} emoji · {p.adaptive ? "takes the text colour, light or dark" : "fixed colours"}</p>
+              <p className="tg-hint text-[13px] leading-snug">{p.count} emoji · {p.adaptive ? "takes the text colour" : "fixed colours"}</p>
             </div>
             {p.link ? (
               <a href={p.link} target="_blank" rel="noopener noreferrer" aria-label={`Add ${p.title} to Telegram`}
@@ -106,8 +104,24 @@ function AddPanel({ view }: { view: View }) {
           </li>
         ))}
       </ul>
-      {!published.length && view.makeCommand ? <a href="#make" className="tg-accent mt-2 inline-block rounded text-[13px] font-medium hover:underline">The make command</a> : null}
+      {!published.length && view.makeCommand ? <a href="#make" className="tg-accent mb-2 inline-block rounded text-[13px] font-medium hover:underline">The make command</a> : null}
     </section>
+  );
+}
+
+/** A folded section at the foot of the page: the summary row is a full-width button. */
+function Fold({ id, title, hint, children }: { id: string; title: string; hint?: string; children: ReactNode }) {
+  return (
+    <details id={id} className="group scroll-mt-24 border-t border-[var(--tg-sep)]">
+      <summary className="flex min-h-14 cursor-pointer list-none items-center gap-3 rounded-lg px-1 py-2 [&::-webkit-details-marker]:hidden">
+        <span className="min-w-0 flex-1">
+          <span className="block text-[17px] font-semibold tracking-tight">{title}</span>
+          {hint ? <span className="tg-hint block text-[13px] leading-snug">{hint}</span> : null}
+        </span>
+        <ChevronDown aria-hidden="true" className="tg-hint size-5 shrink-0 transition-transform group-open:rotate-180 motion-reduce:transition-none" />
+      </summary>
+      <div className="px-1 pt-2 pb-6">{children}</div>
+    </details>
   );
 }
 
@@ -130,23 +144,36 @@ export default async function EmojiKitPage({ params }: PageProps<"/emoji/kits/[s
         <ChevronLeft aria-hidden="true" className="size-5" /> All kits
       </Link>
 
-      {/* What the kit is, and beside it on a wide screen (below it on a phone) how to add it. */}
-      <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-10">
-        <header className="min-w-0 px-1">
-          <div className="flex items-center gap-3">
-            {view.cover ? <KitTile tile={view.cover} size={44} className="rounded-xl" /> : null}
-            <h1 className="min-w-0 text-[26px] leading-tight font-semibold tracking-tight text-balance sm:text-[32px]">{view.title}</h1>
+      {/* The name, the count and the Add buttons; then the parts. Everything else is folded at the foot. */}
+      <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-10">
+        <header className="flex min-w-0 items-center gap-3 px-1">
+          {view.cover ? <KitTile tile={view.cover} size={40} className="rounded-xl" /> : null}
+          <div className="min-w-0">
+            <h1 className="text-[24px] leading-tight font-semibold tracking-tight text-balance sm:text-[30px]">{view.title}</h1>
+            <p className="mt-0.5 flex flex-wrap items-center gap-x-2 text-[14px]">
+              <span className="tabular-nums">{c.tiles} emoji</span>
+              <span className="tg-hint" aria-hidden="true">·</span>
+              <span className="inline-flex items-center gap-1.5 font-medium" style={{ color: published.length ? "#00A63E" : "var(--tg-hint)" }}>
+                <span aria-hidden="true" className="size-1.5 rounded-full bg-current" />
+                {published.length ? "On Telegram" : "Not published"}
+              </span>
+            </p>
           </div>
-          <p className="tg-hint mt-3 max-w-2xl text-[15px] leading-relaxed text-pretty sm:text-[16px]">{view.summary}</p>
-          <p className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-[14px]">
-            <span>{c.tiles} emoji</span>
-            {what.map((w) => <span key={w} className="contents"><span className="tg-hint" aria-hidden="true">·</span><span>{w}</span></span>)}
-            <span className="tg-hint" aria-hidden="true">·</span>
-            <span className="inline-flex items-center gap-1.5 font-medium" style={{ color: published.length ? "#00A63E" : "var(--tg-hint)" }}>
-              <span aria-hidden="true" className="size-1.5 rounded-full bg-current" />
-              {published.length ? "On Telegram" : "Not published"}
-            </span>
-          </p>
+        </header>
+        <AddPanel view={view} />
+      </div>
+
+      <section id="parts" aria-labelledby="parts-title" className="mt-8 scroll-mt-24">
+        <div className="mb-3 px-1">
+          <h2 id="parts-title" className="text-[20px] font-semibold tracking-tight">Parts</h2>
+          <p className="tg-hint mt-0.5 text-[14px] leading-snug">Tap a part for its emoji, custom emoji ids and message HTML.</p>
+        </div>
+        <KitParts view={view} />
+      </section>
+
+      <div className="mt-12 border-b border-[var(--tg-sep)]">
+        <Fold id="about" title="About this kit" hint={what.join(" · ")}>
+          <p className="max-w-2xl text-[15px] leading-relaxed text-pretty">{view.summary}</p>
           {view.brand ? (
             <p className="tg-hint mt-4 max-w-2xl border-l-2 border-[#E17100] pl-3 text-[13px] leading-snug">
               The logos in this kit are trademarks of their owners, shown to name those companies&apos; services; no endorsement by, or
@@ -154,63 +181,44 @@ export default async function EmojiKitPage({ params }: PageProps<"/emoji/kits/[s
               never as your bot&apos;s own identity, and follow each owner&apos;s brand guidelines.
             </p>
           ) : null}
-        </header>
-        <AddPanel view={view} />
-      </div>
+        </Fold>
 
-      <section id="screen" aria-labelledby="screen-title" className="mt-12 scroll-mt-24">
-        <div className="mb-4 max-w-2xl px-1">
-          <h2 id="screen-title" className="text-[22px] font-semibold tracking-tight">In a chat</h2>
-          <p className="tg-hint mt-1 text-[15px] leading-relaxed">A message built from this kit, drawn as each Telegram app lays out text with custom emoji.</p>
-        </div>
-        <KitScreens screens={view.screens} />
-      </section>
+        {view.screens.length ? (
+          <Fold id="screen" title="In a chat" hint="A message built from this kit, in each Telegram app">
+            <KitScreens screens={view.screens} />
+          </Fold>
+        ) : null}
 
-      <section id="parts" aria-labelledby="parts-title" className="mt-14 scroll-mt-24">
-        <div className="mb-4 max-w-2xl px-1">
-          <h2 id="parts-title" className="text-[22px] font-semibold tracking-tight">Parts</h2>
-          <p className="tg-hint mt-1 text-[15px] leading-relaxed">Every part of the kit. Tap one for its emoji, their custom emoji ids and the message HTML.</p>
-        </div>
-        <KitParts view={view} />
-      </section>
-
-      <details id="details" className="group mt-12 scroll-mt-24 border-t border-[var(--tg-sep)] pt-4">
-        <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2 rounded-lg px-1 text-lg font-semibold tracking-tight [&::-webkit-details-marker]:hidden">
-          Technical details
-          <ChevronDown aria-hidden="true" className="tg-hint size-5 transition-transform group-open:rotate-180 motion-reduce:transition-none" />
-        </summary>
-        <div className="mt-3 grid gap-8 px-1 lg:grid-cols-2">
-          <div className="space-y-6">
-            <Facts view={view} />
-            {view.makeCommand ? (
-              <div id="make" className="scroll-mt-24"><CopyRow label={published.length ? "Make it again with the telegram-bot-ui skill" : "Make this kit with the telegram-bot-ui skill, then publish it with your bot"}
-                value={view.makeCommand} accessibleLabel="the make command" /></div>
-            ) : null}
-          </div>
-          <div>
-            <h3 className="text-[15px] font-semibold">Telegram sets</h3>
-            <p className="tg-hint mt-0.5 text-[13px] leading-snug">
-              {published.length ? "Each set is a pack of its own; add the ones you need." : "These sets are not published yet, so there is nothing to add for now."}
-            </p>
-            <ul className="tg-sep mt-2 text-[14px]">
-              {view.packs.map((p) => (
-                <li key={p.key} className="flex min-h-12 items-center gap-3 py-2">
-                  <div className="min-w-0 flex-1">
-                    <p className="text-[13px] break-words">{p.title}</p>
-                    <p className="tg-hint text-[12px]">{p.count} emoji · {p.adaptive ? "repainted in the text colour" : "fixed colours"}</p>
-                  </div>
-                  {p.link ? <a href={p.link} target="_blank" rel="noopener noreferrer" className="tg-accent shrink-0 rounded text-[13px] font-medium hover:underline">Add</a> : null}
-                </li>
-              ))}
-            </ul>
-            <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-[13px]">
-              <a className="tg-accent underline" href={EMOJI_KIT_DOCS_URL}>How kits work</a>
-              <a className="tg-accent underline" href={`/kits/${view.slug}/kit.json`}>kit.json</a>
-              <Link className="tg-accent underline" href={EMOJI_KITS_PATH}>All emoji kits</Link>
+        <Fold id="details" title="Technical details" hint="Library, plates, sets, the make command">
+          <div className="grid gap-8 lg:grid-cols-2">
+            <div className="space-y-6">
+              <Facts view={view} />
+              {view.makeCommand ? (
+                <div id="make" className="scroll-mt-24"><CopyRow label={published.length ? "Make it again with the telegram-bot-ui skill" : "Make this kit with the telegram-bot-ui skill, then publish it with your bot"}
+                  value={view.makeCommand} accessibleLabel="the make command" /></div>
+              ) : null}
+            </div>
+            <div>
+              <h3 className="text-[15px] font-semibold">Telegram sets</h3>
+              <ul className="tg-sep mt-2 text-[14px]">
+                {view.packs.map((p) => (
+                  <li key={p.key} className="flex min-h-12 items-center gap-3 py-2">
+                    <div className="min-w-0 flex-1">
+                      <p className="text-[13px] break-words">{p.title}</p>
+                      <p className="tg-hint text-[12px]">{p.count} emoji · {p.adaptive ? "repainted in the text colour" : "fixed colours"}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-[13px]">
+                <a className="tg-accent underline" href={EMOJI_KIT_DOCS_URL}>How kits work</a>
+                <a className="tg-accent underline" href={`/kits/${view.slug}/kit.json`}>kit.json</a>
+                <Link className="tg-accent underline" href={EMOJI_KITS_PATH}>All emoji kits</Link>
+              </div>
             </div>
           </div>
-        </div>
-      </details>
+        </Fold>
+      </div>
     </>
   );
 }
