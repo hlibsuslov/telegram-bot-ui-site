@@ -1,0 +1,291 @@
+{
+  "schema": "tg-emoji-kits-index/v1",
+  "showcase": [
+    {
+      "label": "Agent plan",
+      "screens": [
+        "ui/screen.json"
+      ]
+    },
+    {
+      "label": "Before and after",
+      "screens": [
+        "_showcase/order-before.json",
+        "_showcase/order-after.json"
+      ]
+    },
+    {
+      "label": "Deploy",
+      "screens": [
+        "brands-tech/screen.json"
+      ]
+    },
+    {
+      "label": "Reviews",
+      "screens": [
+        "controls/screen.json"
+      ]
+    },
+    {
+      "label": "Settings",
+      "screens": [
+        "controls/screen-settings.json"
+      ]
+    },
+    {
+      "label": "Revenue",
+      "screens": [
+        "charts/screen.json"
+      ]
+    }
+  ],
+  "kits": [
+    {
+      "slug": "ui",
+      "title": "Line icons · Lucide",
+      "tagline": "Icons that stand beside two lines of text, with bars and a divider",
+      "summary": "Twenty-five Lucide line icons on black and white plates, each four emoji that stand beside a title and a second line, with value, progress and segment bars, a divider, text-colour inline glyphs and a spinner.",
+      "screens": [
+        "screen.json",
+        "screen-onboarding.json",
+        "screen-poll.json"
+      ],
+      "card": {
+        "blocks": [
+          {
+            "type": "bar",
+            "style": "progress",
+            "color": "blue",
+            "value": 0.62,
+            "width": 6,
+            "label": "62%"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "status",
+      "title": "Status plates",
+      "tagline": "Done, waiting, error and info on coloured plates",
+      "summary": "Eight status icons on green, amber, red and blue plates, so the colour carries the state: done, in progress, failed, for your information.",
+      "screens": [
+        "screen.json",
+        "screen-order.json"
+      ],
+      "card": {
+        "icons": [
+          "check@green",
+          "clock@amber",
+          "x@red",
+          "info@blue"
+        ],
+        "blocks": [
+          {
+            "type": "bar",
+            "style": "segments",
+            "color": "green",
+            "value": 0.6,
+            "width": 5,
+            "label": "3 of 5"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "live",
+      "title": "Live parts",
+      "tagline": "Spinners, pulses and moving bars for work in progress",
+      "summary": "Twelve animated icons (spin, wiggle, beat, draw, pulse, blink, pop) and live bars: progress with moving stripes, busy stripes, and segments whose next step pulses.",
+      "screens": [
+        "screen.json",
+        "screen-level.json"
+      ],
+      "card": {
+        "blocks": [
+          {
+            "type": "bar",
+            "style": "progress-live",
+            "color": "blue",
+            "value": 0.55,
+            "width": 6,
+            "label": "55%"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "controls",
+      "title": "Stars, checkboxes, switches",
+      "tagline": "Ratings, checklists, radio buttons and toggles",
+      "summary": "Rating stars in halves, checkboxes, radio buttons and toggles two emoji wide, in amber, blue, green and the text colour. They show a state; a keyboard button changes it.",
+      "screens": [
+        "screen.json",
+        "screen-settings.json",
+        "screen-checklist.json",
+        "screen-quiz.json"
+      ],
+      "card": {
+        "blocks": [
+          {
+            "type": "bar",
+            "style": "stars",
+            "color": "amber",
+            "value": 4.5,
+            "label": "4.5"
+          },
+          {
+            "type": "line",
+            "gap": false,
+            "runs": [
+              {
+                "part": "toggles/blue",
+                "piece": "on.l"
+              },
+              {
+                "part": "toggles/blue",
+                "piece": "on.r"
+              },
+              {
+                "text": " "
+              },
+              {
+                "part": "toggles/blue",
+                "piece": "off.l"
+              },
+              {
+                "part": "toggles/blue",
+                "piece": "off.r"
+              },
+              {
+                "text": "  "
+              },
+              {
+                "part": "checks/green",
+                "piece": "on"
+              },
+              {
+                "part": "checks/green",
+                "piece": "mixed"
+              },
+              {
+                "part": "checks/green",
+                "piece": "off"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "charts",
+      "title": "Mini-charts",
+      "tagline": "Columns, sparklines, rings and change arrows",
+      "summary": "Columns in eight heights, sparklines whose pieces join into one line, rings filled in eighths and change arrows, in colour and the text colour, scaled from the values a message gives.",
+      "screens": [
+        "screen.json",
+        "screen-server.json"
+      ],
+      "card": {
+        "blocks": [
+          {
+            "type": "chart",
+            "style": "columns",
+            "color": "blue",
+            "values": [
+              21,
+              24,
+              19,
+              31,
+              28,
+              36,
+              25
+            ]
+          },
+          {
+            "type": "line",
+            "gap": false,
+            "runs": [
+              {
+                "part": "spark/green",
+                "piece": "0-1"
+              },
+              {
+                "part": "spark/green",
+                "piece": "1-3"
+              },
+              {
+                "part": "spark/green",
+                "piece": "3-2"
+              },
+              {
+                "part": "spark/green",
+                "piece": "2-5"
+              },
+              {
+                "text": " "
+              },
+              {
+                "part": "ring/blue",
+                "piece": "r5"
+              },
+              {
+                "part": "delta/blue",
+                "piece": "up"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "digits",
+      "title": "Big digits",
+      "tagline": "Totals, scores and countdowns two lines tall",
+      "summary": "Digits and + - % . , : $ € ₽ two lines tall, on black, white and blue scoreboard cards or in the text colour.",
+      "screens": [
+        "screen.json",
+        "screen-score.json"
+      ],
+      "card": {
+        "blocks": [
+          {
+            "type": "number",
+            "plate": "blue",
+            "value": "12:30",
+            "title": "kick-off"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "brands-tech",
+      "title": "Brand logos · AI & dev",
+      "tagline": "AI models and developer tools on their brand colours",
+      "summary": "Thirty-six logos of AI models and developer tools on their brand colours, and the same marks in the text colour.",
+      "screens": [
+        "screen.json",
+        "screen-models.json"
+      ]
+    },
+    {
+      "slug": "brands-money-social",
+      "title": "Brand logos · messengers, payments, crypto",
+      "tagline": "Messengers, social networks, payments and coins",
+      "summary": "Forty-eight logos of messengers and social networks, payment services and crypto on their brand colours, and the same marks in the text colour.",
+      "screens": [
+        "screen.json",
+        "screen-checkout.json",
+        "screen-rates.json"
+      ]
+    },
+    {
+      "slug": "brands-life",
+      "title": "Brand logos · work, platforms, media, shopping",
+      "tagline": "Work tools, platforms, media and shops",
+      "summary": "Fifty-two logos of work tools, platforms and browsers, music, video and games, shopping and travel on their brand colours, and the same marks in the text colour.",
+      "screens": [
+        "screen.json"
+      ]
+    }
+  ]
+}
