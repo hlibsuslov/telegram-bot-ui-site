@@ -1,0 +1,743 @@
+{
+  "schema": "tg-emoji-kit/v1",
+  "title": "Live icons and bars via @hlixli",
+  "seam": 0.11,
+  "preset": "live",
+  "picker_columns": 8,
+  "library": {
+    "name": "lucide",
+    "title": "Lucide",
+    "license": "ISC"
+  },
+  "plates": {
+    "black": {
+      "fill": "#0F172A",
+      "glyph": "#FFFFFF",
+      "ring": "#62748E"
+    }
+  },
+  "made": "2026-11-30",
+  "made_by": "telegram-bot-ui emoji_kit.py",
+  "sets": [
+    {
+      "key": "s1",
+      "adaptive": false,
+      "title": "Live icons and bars via @hlixli",
+      "tiles": [
+        {
+          "file": "tiles/s1/000.webm",
+          "emoji": "⏳",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/001.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/002.webm",
+          "emoji": "🔄",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/003.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/004.webm",
+          "emoji": "⚙️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/005.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/006.webm",
+          "emoji": "🔔",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/007.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/008.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/009.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/010.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/011.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/012.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/013.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/014.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/015.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/016.webm",
+          "emoji": "❤️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/017.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/018.webm",
+          "emoji": "✅",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/019.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/020.webm",
+          "emoji": "📈",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/021.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/022.webm",
+          "emoji": "✨",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/023.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/024.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/025.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/026.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/027.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/028.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/029.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/030.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/031.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/032.webm",
+          "emoji": "⚡",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/033.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/034.webm",
+          "emoji": "🚀",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/035.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/036.webm",
+          "emoji": "🎁",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/037.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/038.webm",
+          "emoji": "📨",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/039.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/040.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/041.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/042.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/043.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/044.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/045.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/046.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/047.webm",
+          "emoji": "▫️",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/048.png",
+          "emoji": "⬜",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/049.webm",
+          "emoji": "🟦",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/050.webm",
+          "emoji": "⬜",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/051.webm",
+          "emoji": "🟦",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/052.webm",
+          "emoji": "🟦",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/053.webm",
+          "emoji": "🟦",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/054.png",
+          "emoji": "⬜",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/055.webm",
+          "emoji": "🟦",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/056.webm",
+          "emoji": "⬜",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/057.webm",
+          "emoji": "🟦",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/058.webm",
+          "emoji": "🟦",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/059.webm",
+          "emoji": "🟦",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/060.png",
+          "emoji": "⬜",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/061.webm",
+          "emoji": "⬜",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/062.webm",
+          "emoji": "🟦",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/063.webm",
+          "emoji": "🟦",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/064.webm",
+          "emoji": "🟦",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/065.webm",
+          "emoji": "🟦",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/066.webm",
+          "emoji": "🟦",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/067.webm",
+          "emoji": "🟦",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s1/068.png",
+          "emoji": "🟩",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/069.png",
+          "emoji": "🟩",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/070.png",
+          "emoji": "⬜",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s1/071.webm",
+          "emoji": "⬜",
+          "format": "video"
+        }
+      ],
+      "parts": [
+        {
+          "name": "progress-live/blue",
+          "kind": "bar",
+          "style": "progress-live",
+          "color": "blue",
+          "pieces": {
+            "start.empty": 48,
+            "start.full": 49,
+            "start.q1": 50,
+            "start.q2": 51,
+            "start.q3": 52,
+            "start.q4": 53,
+            "mid.empty": 54,
+            "mid.full": 55,
+            "mid.q1": 56,
+            "mid.q2": 57,
+            "mid.q3": 58,
+            "mid.q4": 59,
+            "end.empty": 60,
+            "end.q1": 61,
+            "end.q2": 62,
+            "end.q3": 63,
+            "end.q4": 64
+          },
+          "set": "s1"
+        },
+        {
+          "name": "stripes/blue",
+          "kind": "bar",
+          "style": "stripes",
+          "color": "blue",
+          "pieces": {
+            "start": 65,
+            "mid": 66,
+            "end": 67
+          },
+          "set": "s1"
+        },
+        {
+          "name": "segments-live/green",
+          "kind": "bar",
+          "style": "segments-live",
+          "color": "green",
+          "pieces": {
+            "on": 68,
+            "half": 69,
+            "off": 70,
+            "live": 71
+          },
+          "set": "s1"
+        },
+        {
+          "name": "loader-spin",
+          "kind": "icon",
+          "plate": "black",
+          "cells": 2,
+          "motion": "spin",
+          "source": "lucide",
+          "set": "s1",
+          "tiles": [
+            0,
+            1,
+            8,
+            9
+          ]
+        },
+        {
+          "name": "refresh-spin",
+          "kind": "icon",
+          "plate": "black",
+          "cells": 2,
+          "motion": "spin",
+          "source": "lucide",
+          "set": "s1",
+          "tiles": [
+            2,
+            3,
+            10,
+            11
+          ]
+        },
+        {
+          "name": "settings-spin",
+          "kind": "icon",
+          "plate": "black",
+          "cells": 2,
+          "motion": "spin",
+          "source": "lucide",
+          "set": "s1",
+          "tiles": [
+            4,
+            5,
+            12,
+            13
+          ]
+        },
+        {
+          "name": "bell-wiggle",
+          "kind": "icon",
+          "plate": "black",
+          "cells": 2,
+          "motion": "wiggle",
+          "source": "lucide",
+          "set": "s1",
+          "tiles": [
+            6,
+            7,
+            14,
+            15
+          ]
+        },
+        {
+          "name": "heart-beat",
+          "kind": "icon",
+          "plate": "black",
+          "cells": 2,
+          "motion": "beat",
+          "source": "lucide",
+          "set": "s1",
+          "tiles": [
+            16,
+            17,
+            24,
+            25
+          ]
+        },
+        {
+          "name": "check-draw",
+          "kind": "icon",
+          "plate": "black",
+          "cells": 2,
+          "motion": "draw",
+          "source": "lucide",
+          "set": "s1",
+          "tiles": [
+            18,
+            19,
+            26,
+            27
+          ]
+        },
+        {
+          "name": "trend-up-draw",
+          "kind": "icon",
+          "plate": "black",
+          "cells": 2,
+          "motion": "draw",
+          "source": "lucide",
+          "set": "s1",
+          "tiles": [
+            20,
+            21,
+            28,
+            29
+          ]
+        },
+        {
+          "name": "sparkles-pulse",
+          "kind": "icon",
+          "plate": "black",
+          "cells": 2,
+          "motion": "pulse",
+          "source": "lucide",
+          "set": "s1",
+          "tiles": [
+            22,
+            23,
+            30,
+            31
+          ]
+        },
+        {
+          "name": "bolt-blink",
+          "kind": "icon",
+          "plate": "black",
+          "cells": 2,
+          "motion": "blink",
+          "source": "lucide",
+          "set": "s1",
+          "tiles": [
+            32,
+            33,
+            40,
+            41
+          ]
+        },
+        {
+          "name": "rocket-wiggle",
+          "kind": "icon",
+          "plate": "black",
+          "cells": 2,
+          "motion": "wiggle",
+          "source": "lucide",
+          "set": "s1",
+          "tiles": [
+            34,
+            35,
+            42,
+            43
+          ]
+        },
+        {
+          "name": "gift-pop",
+          "kind": "icon",
+          "plate": "black",
+          "cells": 2,
+          "motion": "pop",
+          "source": "lucide",
+          "set": "s1",
+          "tiles": [
+            36,
+            37,
+            44,
+            45
+          ]
+        },
+        {
+          "name": "send-draw",
+          "kind": "icon",
+          "plate": "black",
+          "cells": 2,
+          "motion": "draw",
+          "source": "lucide",
+          "set": "s1",
+          "tiles": [
+            38,
+            39,
+            46,
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "key": "s2",
+      "adaptive": true,
+      "title": "Live icons and bars via @hlixli · text colour",
+      "tiles": [
+        {
+          "file": "tiles/s2/000.png",
+          "emoji": "⬜",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/001.webm",
+          "emoji": "⬛",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s2/002.webm",
+          "emoji": "⬜",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s2/003.webm",
+          "emoji": "⬛",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s2/004.webm",
+          "emoji": "⬛",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s2/005.webm",
+          "emoji": "⬛",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s2/006.png",
+          "emoji": "⬜",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/007.webm",
+          "emoji": "⬛",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s2/008.webm",
+          "emoji": "⬜",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s2/009.webm",
+          "emoji": "⬛",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s2/010.webm",
+          "emoji": "⬛",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s2/011.webm",
+          "emoji": "⬛",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s2/012.png",
+          "emoji": "⬜",
+          "format": "static"
+        },
+        {
+          "file": "tiles/s2/013.webm",
+          "emoji": "⬜",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s2/014.webm",
+          "emoji": "⬛",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s2/015.webm",
+          "emoji": "⬛",
+          "format": "video"
+        },
+        {
+          "file": "tiles/s2/016.webm",
+          "emoji": "⬛",
+          "format": "video"
+        }
+      ],
+      "parts": [
+        {
+          "name": "progress-live/adaptive",
+          "kind": "bar",
+          "style": "progress-live",
+          "color": "adaptive",
+          "pieces": {
+            "start.empty": 0,
+            "start.full": 1,
+            "start.q1": 2,
+            "start.q2": 3,
+            "start.q3": 4,
+            "start.q4": 5,
+            "mid.empty": 6,
+            "mid.full": 7,
+            "mid.q1": 8,
+            "mid.q2": 9,
+            "mid.q3": 10,
+            "mid.q4": 11,
+            "end.empty": 12,
+            "end.q1": 13,
+            "end.q2": 14,
+            "end.q3": 15,
+            "end.q4": 16
+          },
+          "set": "s2"
+        }
+      ]
+    }
+  ]
+}

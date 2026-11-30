@@ -1,0 +1,57 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Revenue this week",
+ "kind": "result",
+ "kit": "charts",
+ "about": "A big number two lines tall on scoreboard cards, a column per day, the change as an arrow.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Revenue this week",
+   "bold": true
+  },
+  {
+   "type": "number",
+   "kit": "digits",
+   "plate": "black",
+   "value": "$184 520",
+   "subtitle": "25–30 November",
+   "gap": false
+  },
+  {
+   "type": "chart",
+   "style": "columns",
+   "color": "blue",
+   "values": [
+    21,
+    24,
+    19,
+    31,
+    28,
+    36,
+    25
+   ],
+   "label": "Mon – Sun"
+  },
+  {
+   "type": "bar",
+   "style": "delta",
+   "color": "blue",
+   "value": 12,
+   "label": "+12% on last week",
+   "gap": false
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "By day",
+    "id": "by_day"
+   },
+   {
+    "label": "Export",
+    "id": "export"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Setup: step 2 of 4",
+ "kind": "form",
+ "kit": "ui",
+ "about": "Steps as icons on two plates (done white, current black), one segment bar for the whole flow.",
+ "blocks": [
+  {
+   "type": "bar",
+   "style": "segments",
+   "color": "green",
+   "value": 0.375,
+   "width": 8,
+   "label": "step 2 of 4"
+  },
+  {
+   "type": "item",
+   "icon": "user",
+   "plate": "white",
+   "title": "Profile",
+   "subtitle": "done"
+  },
+  {
+   "type": "item",
+   "icon": "bell",
+   "plate": "black",
+   "title": "Notifications",
+   "subtitle": "now: pick what to hear about",
+   "bold": true
+  },
+  {
+   "type": "item",
+   "icon": "lock",
+   "plate": "white",
+   "title": "Security",
+   "subtitle": "next"
+  },
+  {
+   "type": "item",
+   "icon": "gift",
+   "plate": "white",
+   "title": "Setup bonus",
+   "subtitle": "at the end"
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "Done",
+    "id": "next",
+    "style": "primary",
+    "icon": "check"
+   }
+  ],
+  [
+   {
+    "label": "Skip",
+    "id": "skip"
+   }
+  ]
+ ]
+}

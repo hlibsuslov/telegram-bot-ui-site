@@ -3,7 +3,9 @@ import { connection } from "next/server";
 import { LOCALES, languages, libraryPath, mosaicPath } from "@/content/emoji-seo";
 import { VERIFIED_ON } from "@/content/site";
 import { catalogVersion } from "@/lib/emoji-facets";
-import { EMOJI_API_DOCS_PATH, EMOJI_GUIDE_PATH, EMOJI_MOSAIC_PATH, emojiPackPath } from "@/lib/emoji-links";
+import { EMOJI_API_DOCS_PATH, EMOJI_GUIDE_PATH, EMOJI_KITS_PATH, EMOJI_MOSAIC_PATH, emojiPackPath } from "@/lib/emoji-links";
+import { kitPath } from "@/lib/emoji-kits";
+import { getKits } from "@/lib/emoji-kits-data";
 import { getLibrary } from "@/lib/emoji-library";
 import { siteUrl } from "@/lib/site-url";
 
@@ -12,11 +14,12 @@ const PAGE_UPDATED = {
   "": "2026-11-27",
   [EMOJI_MOSAIC_PATH]: "2026-11-27",
   "/emoji": "2026-11-27",
+  [EMOJI_KITS_PATH]: "2026-11-30",
   [EMOJI_GUIDE_PATH]: "2026-11-23",
   [EMOJI_API_DOCS_PATH]: "2026-11-25",
   "/studio": "2026-11-25",
   "/agents": "2026-11-25",
-  "/privacy": "2026-11-27",
+  "/privacy": "2026-11-30",
 };
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -38,6 +41,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     sitePage("", 1),
     ...localized(mosaicPath, 0.9, latest(PAGE_UPDATED[EMOJI_MOSAIC_PATH], VERIFIED_ON)),
     ...localized(libraryPath, 0.9, latest(PAGE_UPDATED["/emoji"], catalog)),
+    sitePage(EMOJI_KITS_PATH, 0.7),
+    ...getKits().map((kit) => page(kitPath(kit.slug), 0.5, latest(PAGE_UPDATED[EMOJI_KITS_PATH], VERIFIED_ON))),
     sitePage(EMOJI_GUIDE_PATH, 0.7),
     sitePage(EMOJI_API_DOCS_PATH, 0.6),
     sitePage("/studio", 0.6),

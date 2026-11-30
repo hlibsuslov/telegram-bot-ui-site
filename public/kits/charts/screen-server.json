@@ -1,0 +1,67 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Server resources",
+ "kind": "status",
+ "kit": "charts",
+ "about": "A ring in eighths for each resource, coloured by threshold (green fine, amber near the limit), and memory as a sparkline.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "srv-1 · updated 14:05",
+   "bold": true
+  },
+  {
+   "type": "bar",
+   "style": "ring",
+   "color": "green",
+   "value": 0.25,
+   "label": "CPU · 25%",
+   "gap": false
+  },
+  {
+   "type": "bar",
+   "style": "ring",
+   "color": "blue",
+   "value": 0.62,
+   "label": "Disk · 318 of 512 GB",
+   "gap": false
+  },
+  {
+   "type": "bar",
+   "style": "ring",
+   "color": "amber",
+   "value": 0.86,
+   "label": "Memory · 86%",
+   "gap": false
+  },
+  {
+   "type": "chart",
+   "style": "spark",
+   "color": "adaptive",
+   "values": [
+    40,
+    52,
+    47,
+    66,
+    71,
+    63,
+    58,
+    86
+   ],
+   "label": "memory, 8 hours"
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "Restart",
+    "id": "restart",
+    "style": "danger"
+   },
+   {
+    "label": "Logs",
+    "id": "logs"
+   }
+  ]
+ ]
+}

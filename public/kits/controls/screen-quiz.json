@@ -1,0 +1,62 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Question of the day",
+ "kind": "form",
+ "kit": "controls",
+ "about": "Text-colour radio buttons and stars: one look in light and dark themes, a calm quiz card.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "What reaches a thousand subscribers fastest?",
+   "bold": true
+  },
+  {
+   "type": "checklist",
+   "style": "radios",
+   "color": "adaptive",
+   "gap": false,
+   "items": [
+    {
+     "text": "Messages one by one"
+    },
+    {
+     "text": "A channel post",
+     "on": true
+    },
+    {
+     "text": "A post in a group"
+    }
+   ]
+  },
+  {
+   "type": "bar",
+   "style": "stars",
+   "color": "adaptive",
+   "value": 3,
+   "label": "difficulty"
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "1",
+    "id": "a1"
+   },
+   {
+    "label": "2",
+    "id": "a2"
+   },
+   {
+    "label": "3",
+    "id": "a3"
+   }
+  ],
+  [
+   {
+    "label": "Answer",
+    "id": "answer",
+    "style": "primary"
+   }
+  ]
+ ]
+}

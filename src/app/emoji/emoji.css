@@ -130,3 +130,49 @@
   content-visibility: auto;
   contain-intrinsic-block-size: auto 11.5rem;
 }
+
+/* Emoji kits (kit-tiles.tsx): tiles drawn as Telegram draws custom emoji in text. An adaptive tile is a mask
+   filled with the text colour, as Telegram repaints a needs_repainting set; lines keep their height whatever
+   the emoji size, so the rows of a 2x2 icon overlap like they do in the clients. */
+.kit-tile { display: block; flex: none; position: relative; }
+.kit-ad {
+  background: currentColor;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+.kit-fb { display: flex; align-items: center; justify-content: center; line-height: 1; }
+.kit-ln { display: flex; align-items: center; white-space: pre; position: relative; }
+.kit-tx { white-space: pre-wrap; overflow-wrap: anywhere; }
+.kit-ln > .kit-t { white-space: pre; }
+/* A message bubble on a flat backdrop; the light one keeps a hairline so it stays apart from a white card. */
+.kit-bubble { border-radius: 16px; border: 1px solid transparent; }
+.kit-bubble[data-tone="light"] { border-color: #CAD5E2; }
+@media (forced-colors: active) {
+  .kit-ad { forced-color-adjust: none; }
+}
+/* The flat chat colour behind a kit card's parts; adaptive parts take the page's text colour on it. Kit pages
+   use flat panels: the card colour with a hairline edge, no shadow. */
+.tg { --kit-chat: #E4EAF1; --kit-edge: #CAD5E2; }
+.dark .tg { --kit-chat: #17212B; --kit-edge: rgb(255 255 255 / 0.12); }
+.kit-panel { background: var(--tg-card); border: 1px solid var(--kit-edge); }
+/* A segmented switch: the picked option is a card on a quiet track. */
+.kit-seg { background: color-mix(in srgb, var(--tg-text) 6%, transparent); }
+.kit-seg > [aria-checked="true"], .kit-seg > [aria-selected="true"] { background: var(--tg-card); color: var(--tg-text); box-shadow: 0 0 0 1px var(--kit-edge); }
+.kit-seg > [aria-checked="false"], .kit-seg > [aria-selected="false"] { color: var(--tg-hint); }
+.kit-chat { background: var(--kit-chat); color: var(--tg-text); }
+/* A run of neighbouring video tiles in a line (kit-tiles.tsx TileRun); still runs are one canvas. */
+.kit-run { display: flex; flex: none; align-items: center; position: relative; }
+/* The showcase stage: the chat wallpaper of the picked tone, with a faint dot grid so the phone stands on something. */
+.kit-stage { background: radial-gradient(circle at 1px 1px, rgb(15 23 42 / 0.07) 1px, transparent 0) 0 0 / 18px 18px, #DFE6EE; border: 1px solid var(--kit-edge); }
+.kit-stage[data-tone="dark"] { background: radial-gradient(circle at 1px 1px, rgb(255 255 255 / 0.06) 1px, transparent 0) 0 0 / 18px 18px, #0E1621; color: #fff; }
+.kit-stage[data-tone="dark"] .kit-panel { background: #17212B; border-color: rgb(255 255 255 / 0.1); }
+.kit-stage[data-tone="dark"] .tg-hint { color: #8B9BAB; }
+.kit-stage[data-tone="dark"] .kit-seg { background: rgb(255 255 255 / 0.08); }
+.kit-stage[data-tone="dark"] .kit-seg > [aria-checked="true"] { background: #17212B; color: #fff; }
+.kit-stage[data-tone="light"] { color: #000; }
+.kit-stage[data-tone="light"] .kit-panel { background: #fff; border-color: #CAD5E2; }
+.kit-stage[data-tone="light"] .tg-hint { color: #62748E; }
+.kit-stage[data-tone="light"] .kit-seg { background: rgb(15 23 42 / 0.06); }
+.kit-stage[data-tone="light"] .kit-seg > [aria-checked="true"] { background: #fff; color: #000; }

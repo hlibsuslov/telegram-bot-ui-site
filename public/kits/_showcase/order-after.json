@@ -1,0 +1,91 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "After: the same facts as kit parts",
+ "kind": "status",
+ "kit": "charts",
+ "about": "The same order with status plates, a ring for the share, big digits for the total, stars, switches and a 2x2 icon; every fact keeps its words.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Order 4821",
+   "bold": true
+  },
+  {
+   "type": "item",
+   "kit": "status",
+   "icon": "check",
+   "plate": "green",
+   "title": "Paid",
+   "subtitle": "today, 09:12"
+  },
+  {
+   "type": "item",
+   "kit": "status",
+   "icon": "clock",
+   "plate": "amber",
+   "title": "On the way",
+   "subtitle": "courier by 18:00"
+  },
+  {
+   "type": "bar",
+   "kit": "charts",
+   "style": "ring",
+   "color": "blue",
+   "value": 0.62,
+   "label": "62% of the way delivered"
+  },
+  {
+   "type": "number",
+   "kit": "digits",
+   "plate": "black",
+   "value": "$49.90",
+   "subtitle": "Total"
+  },
+  {
+   "type": "text",
+   "text": "Shop rating",
+   "gap": false
+  },
+  {
+   "type": "bar",
+   "kit": "controls",
+   "style": "stars",
+   "color": "amber",
+   "value": 4.7,
+   "label": "4.7",
+   "gap": false
+  },
+  {
+   "type": "toggles",
+   "kit": "controls",
+   "color": "blue",
+   "items": [
+    {
+     "text": "Delivery notifications",
+     "on": true
+    },
+    {
+     "text": "Courier call",
+     "on": false
+    }
+   ]
+  },
+  {
+   "type": "item",
+   "kit": "ui",
+   "icon": "box",
+   "plate": "black",
+   "title": "Parcel",
+   "subtitle": "handed over for delivery"
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "id": "track",
+    "label": "Track",
+    "url": "https://example.com/track/4821"
+   }
+  ]
+ ]
+}

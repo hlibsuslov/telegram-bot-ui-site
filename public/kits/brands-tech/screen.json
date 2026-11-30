@@ -1,0 +1,67 @@
+{
+ "schema": "tg-emoji-layout/v1",
+ "title": "Deploy: main to production",
+ "kind": "status",
+ "kit": "brands-tech",
+ "about": "Brand logos as the steps of a pipeline, bars from the UI and live kits beside them.",
+ "blocks": [
+  {
+   "type": "item",
+   "icon": "github",
+   "title": "Tests",
+   "bar": {
+    "kit": "ui",
+    "style": "progress",
+    "color": "blue",
+    "value": 1,
+    "width": 5
+   },
+   "subtitle": "128 of 128"
+  },
+  {
+   "type": "item",
+   "icon": "docker",
+   "title": "Image",
+   "bar": {
+    "kit": "ui",
+    "style": "progress",
+    "color": "blue",
+    "value": 1,
+    "width": 5
+   },
+   "subtitle": "412 MB"
+  },
+  {
+   "type": "item",
+   "icon": "vercel",
+   "title": "Rollout",
+   "bar": {
+    "kit": "live",
+    "style": "progress-live",
+    "color": "blue",
+    "value": 0.55,
+    "width": 5
+   },
+   "subtitle": "55%"
+  },
+  {
+   "type": "item",
+   "icon": "cloudflare",
+   "title": "Cache purge",
+   "subtitle": "waits for the rollout"
+  }
+ ],
+ "buttons": [
+  [
+   {
+    "label": "Logs",
+    "id": "logs"
+   },
+   {
+    "label": "Cancel",
+    "id": "cancel",
+    "style": "danger"
+   }
+  ]
+ ]
+}
