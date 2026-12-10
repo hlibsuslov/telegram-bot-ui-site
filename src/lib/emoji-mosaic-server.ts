@@ -14,6 +14,8 @@ import "server-only";
 import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 import { request } from "node:https";
 import { MAX_EMOJI, MAX_EMOJI_VIDEO_BYTES, mosaicMessage } from "./emoji-mosaic";
+import { SITE_ORIGIN } from "@/content/site";
+import { siteUrl } from "@/lib/site-url";
 
 export const SESSION_COOKIE = "mosaic_session";
 const SESSION_SECONDS = 2 * 60 * 60;
@@ -311,10 +313,13 @@ export function botCaller(token: string): BotCall {
   });
 }
 
-/** Cookie-carrying POSTs must come from this site: SameSite=Strict plus an Origin check. */
+/** Cookie-carrying POSTs must come from this site: SameSite=Strict plus an Origin check. Behind the reverse proxy
+ *  req.url carries the container's own address (http://0.0.0.0:3000), not the public one, so the site's public
+ *  origin is accepted by name. */
 export function sameOrigin(req: Request): void {
   const origin = req.headers.get("origin");
-  if (origin && origin !== new URL(req.url).origin) throw new MosaicError(403, "CROSS_SITE", "requests must come from this site");
+  if (!origin || origin === SITE_ORIGIN || origin === new URL(siteUrl()).origin || origin === new URL(req.url).origin) return;
+  throw new MosaicError(403, "CROSS_SITE", "requests must come from this site");
 }
 
 export function mosaicErrorResponse(err: unknown): Response {

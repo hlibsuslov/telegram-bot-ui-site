@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import { createHash, createHmac } from "node:crypto";
 import { describe, test } from "node:test";
-import { addTile, addTiles, type BotCall, checkTile, cleanEmoji, finishPack, MosaicError, newJob, PACK_TITLE, readJob, readSession, sessionCookie, verifyLogin } from "@/lib/emoji-mosaic-server";
+import { addTile, addTiles, type BotCall, checkTile, cleanEmoji, finishPack, MosaicError, newJob, PACK_TITLE, readJob, readSession, sameOrigin, sessionCookie, verifyLogin } from "@/lib/emoji-mosaic-server";
 
 const TOKEN = "123456:mosaic-test-token";
 const CONFIG = { token: TOKEN, username: "MosaicMakerBot" };
@@ -156,5 +156,23 @@ describe("tiles and the message", () => {
     assert.throws(() => checkTile(new Uint8Array(65 * 1024).fill(0x1a), "video"), /64 KB/);
     assert.throws(() => checkTile(new Uint8Array([0x89, 0x50, 0x4e, 0x47]), "video"), /WEBM/);
     assert.throws(() => checkTile(WEBM, "static"), /100x100 PNG/);
+  });
+});
+
+describe("same-origin check", () => {
+  const post = (url: string, origin?: string) => new Request(url, { method: "POST", headers: origin ? { Origin: origin } : {} });
+
+  test("accepts the public site behind the reverse proxy, where the server sees its own internal address", () => {
+    assert.doesNotThrow(() => sameOrigin(post("http://0.0.0.0:3000/api/mosaic/session", "https://telegram-bot-ui.hlixli.com")));
+  });
+
+  test("accepts the request's own origin and a request without Origin", () => {
+    assert.doesNotThrow(() => sameOrigin(post("http://localhost:3005/api/mosaic/pack", "http://localhost:3005")));
+    assert.doesNotThrow(() => sameOrigin(post("http://0.0.0.0:3000/api/mosaic/pack")));
+  });
+
+  test("refuses other sites", () => {
+    assert.throws(() => sameOrigin(post("http://0.0.0.0:3000/api/mosaic/pack", "https://evil.example")), /come from this site/);
+    assert.throws(() => sameOrigin(post("http://0.0.0.0:3000/api/mosaic/pack", "http://telegram-bot-ui.hlixli.com")), /come from this site/);
   });
 });
