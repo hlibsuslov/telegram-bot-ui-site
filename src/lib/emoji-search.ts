@@ -91,12 +91,11 @@ export function emojiSearchText(fallback: string, tags: string[]): string {
 // ------------------------------------------------------------------ index
 
 type Index = {
-  emojiTerms: Map<string, Map<number, number>>;   // stem -> emoji index -> weight
+  emojiTerms: Map<string, Uint32Array>;           // stem -> one posting per emoji: index * 8 + weight
   packTerms: Map<string, Map<number, number>>;    // stem -> pack index -> weight
   byFallback: Map<string, number[]>;
   surface: Map<string, { word: string; n: number }>; // stem -> commonest whole word, how many emoji carry it
   stems: string[];
-  tagStems: Map<number, string[]>;                // emoji index -> stems of its own tags
   packTagStems: string[][];
 };
 
@@ -108,12 +107,27 @@ function put(map: Map<string, Map<number, number>>, key: string, at: number, w: 
   if ((m.get(at) ?? 0) < w) m.set(at, w);
 }
 
+// A Map per term costs close to 100 MB of heap for the whole catalog; typed arrays cost a few.
+// Weights are 1 to 5, so three bits hold one.
+function pack(terms: Map<string, Map<number, number>>): Map<string, Uint32Array> {
+  const out = new Map<string, Uint32Array>();
+  for (const [term, byEmoji] of terms) {
+    const list = new Uint32Array(byEmoji.size);
+    let n = 0;
+    for (const [i, weight] of byEmoji) list[n++] = i * 8 + weight;
+    out.set(term, list);
+    terms.delete(term); // free as we go
+  }
+  return out;
+}
+
+const ownStems = (e: SearchEmoji) => e.tags.flatMap((t) => words(t, true)).map(stem);
+
 function build(src: SearchSource): Index {
   const emojiTerms = new Map<string, Map<number, number>>();
   const packTerms = new Map<string, Map<number, number>>();
   const byFallback = new Map<string, number[]>();
   const surface = new Map<string, { word: string; n: number }>();
-  const tagStems = new Map<number, string[]>();
   const meaningCache = new Map<string, Weighted[]>();
   const count = (word: string, weight = 1) => {
     const s = stem(word);
@@ -152,7 +166,6 @@ function build(src: SearchSource): Index {
       meaningCache.set(f, meaning);
     }
     const own = e.tags.flatMap((t) => words(t, true));
-    tagStems.set(i, own.map(stem));
     for (const w of own) { put(emojiTerms, stem(w), i, 5); count(w); }
     for (const [w, weight] of meaning) { put(emojiTerms, stem(w), i, weight); count(w); }
     for (const t of e.fw ?? []) for (const w of words(t)) {
@@ -160,11 +173,15 @@ function build(src: SearchSource): Index {
       count(w);
     }
   });
-  return { emojiTerms, packTerms, byFallback, surface, stems: [...new Set([...emojiTerms.keys(), ...packTerms.keys()])], tagStems, packTagStems };
+  const stems = [...new Set([...emojiTerms.keys(), ...packTerms.keys()])];
+  return { emojiTerms: pack(emojiTerms), packTerms, byFallback, surface, stems, packTagStems };
 }
 
 function indexOf(src: SearchSource): Index {
-  if (cached?.key !== src.revision) cached = { key: src.revision, index: build(src) };
+  if (cached?.key !== src.revision) {
+    cached = null; // let the old index go before the new one is built: both at once do not fit
+    cached = { key: src.revision, index: build(src) };
+  }
   return cached.index;
 }
 
@@ -228,7 +245,10 @@ function runSearch(src: SearchSource, query: string, limit: number, pack: string
     const emoji = new Map<number, number>();
     const packs = new Map<number, number>();
     for (const [t, how] of expand(ix, w)) {
-      for (const [i, weight] of ix.emojiTerms.get(t) ?? []) emoji.set(i, Math.max(emoji.get(i) ?? 0, weight * how));
+      for (const posting of ix.emojiTerms.get(t) ?? []) {
+        const i = posting >>> 3;
+        emoji.set(i, Math.max(emoji.get(i) ?? 0, (posting & 7) * how));
+      }
       for (const [i, weight] of ix.packTerms.get(t) ?? []) packs.set(i, Math.max(packs.get(i) ?? 0, weight * how));
     }
     parts.push({ emoji, packs });
@@ -307,9 +327,9 @@ function runSearch(src: SearchSource, query: string, limit: number, pack: string
         weight = Math.max(weight, w);
         support++;
       }
-      for (const [i, w] of ix.emojiTerms.get(s) ?? []) {
-        if (!scores.has(i)) continue;
-        weight = Math.max(weight, w);
+      for (const posting of ix.emojiTerms.get(s) ?? []) {
+        if (!scores.has(posting >>> 3)) continue;
+        weight = Math.max(weight, posting & 7);
         if (++support >= 30) break;
       }
       if (support) {
@@ -324,7 +344,7 @@ function runSearch(src: SearchSource, query: string, limit: number, pack: string
   const relatedPacks = new Map<string, Set<number>>();
   if ((qWords.length || emojiInQuery.length) && qWords.length < 6) for (const [i] of ordered.slice(0, 240)) {
     const p = src.emoji[i].p;
-    for (const s of [...(ix.tagStems.get(i) ?? []), ...ix.packTagStems[p]]) {
+    for (const s of [...ownStems(src.emoji[i]), ...ix.packTagStems[p]]) {
       if (qStems.has(s) || s.length < 3 || s === "emoji" || s === "pack") continue;
       const support = relatedPacks.get(s);
       if (support) support.add(p);

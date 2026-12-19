@@ -18,6 +18,7 @@ import type { ErrorCode } from "./emoji-api-contract";
 import { emojiFile, type Format } from "./emoji-card";
 import { fixtureAnimation, fixturePack, fixturePreview, fixturesOn } from "./emoji-fixtures";
 import { PACK_NAME } from "./emoji-pack-list";
+import { processCache } from "./process-cache";
 
 export const EMOJI_ID = /^\d{1,20}$/;
 const FILE_PATH = /^[A-Za-z0-9_-]+(\/[A-Za-z0-9_.-]+)*$/;
@@ -139,12 +140,28 @@ async function call<T>(method: "getStickerSet" | "getFile" | "getCustomEmojiStic
 
 // ------------------------------------------------------------------ sets, cached per instance
 
-const sets = new Map<string, { at: number; set: StickerSet }>();
-const inflight = new Map<string, Promise<StickerSet>>();
+const sets = processCache("sticker-sets", () => new Map<string, { at: number; set: StickerSet }>());
+const inflight = processCache("sticker-sets-inflight", () => new Map<string, Promise<StickerSet>>());
 const missingSets = new Map<string, number>(); // pack names Telegram does not know, with when we asked
 const MISSING_TTL_MS = 10 * 60 * 1000;
 
-/** The raw set: an hour in memory for successes, ten minutes for "no such pack"; other errors are
+/** What the site reads of a set. Telegram's answer carries several times more per sticker (unique ids,
+ *  sizes, a second thumbnail), and up to SET_CACHE_MAX sets stay in memory. */
+export function slimSet(set: StickerSet): StickerSet {
+  return {
+    name: set.name,
+    title: set.title,
+    sticker_type: set.sticker_type,
+    // Only custom emoji sets are ever read sticker by sticker.
+    stickers: set.sticker_type !== "custom_emoji" ? [] : (set.stickers ?? []).map((s) => ({
+      file_id: s.file_id, custom_emoji_id: s.custom_emoji_id, emoji: s.emoji, is_animated: s.is_animated,
+      is_video: s.is_video, needs_repainting: s.needs_repainting,
+      thumbnail: s.thumbnail && { file_id: s.thumbnail.file_id },
+    })),
+  };
+}
+
+/** The set, cut to what is used: an hour in memory for successes, ten minutes for "no such pack"; other errors are
  *  never kept. Keys are lower-case, so case variants of one name cost one Telegram call. */
 async function stickerSet(name: string): Promise<StickerSet> {
   const key = name.toLowerCase();
@@ -155,7 +172,8 @@ async function stickerSet(name: string): Promise<StickerSet> {
   const running = inflight.get(key);
   if (running) return running;
   const p = call<StickerSet>("getStickerSet", { name })
-    .then((set) => {
+    .then((answer) => {
+      const set = slimSet(answer);
       if (sets.size >= SET_CACHE_MAX) sets.delete(sets.keys().next().value as string);
       sets.set(key, { at: Date.now(), set });
       return set;

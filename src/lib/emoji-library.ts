@@ -12,6 +12,7 @@ import { resolvePack, type Format, type PackEmoji } from "./emoji-pack";
 import { listedPacks, OTHER, type ListedPack } from "./emoji-pack-list";
 import { emojiSearchText, type SearchSource } from "./emoji-search";
 import { slotEmoji } from "./emoji-slots";
+import { processCache } from "./process-cache";
 import { telegramPackUrl } from "./emoji-links";
 import { emojiFacets, facetTokens, facetWords, packFacets, taxonomy } from "./emoji-facets";
 
@@ -54,8 +55,7 @@ export function parseTags(text: string): Map<string, string[]> {
   return out;
 }
 
-let parsedTags: Map<string, string[]> | undefined;
-const packTags = () => parsedTags ??= parseTags(tagsText);
+const packTags = () => processCache("pack-tags", () => parseTags(tagsText));
 
 const strip = (s: string) => s.replace(/[︎️]/g, "");
 
@@ -151,6 +151,14 @@ export async function getLibrary(): Promise<Library> {
   };
   const source: SearchSource = { ...body, revision: revisionOf(JSON.stringify(body)) };
   return { packs, categories, collections: collections(packs), listed: list.length, unavailable, source };
+}
+
+let reading: Promise<Library> | null = null;
+
+/** getLibrary() decodes a fresh copy of the cached entry (some 30 MB) on every call: API requests that
+ *  arrive together share one. Nothing is kept once it settles. */
+export function sharedLibrary(): Promise<Library> {
+  return reading ??= getLibrary().finally(() => { reading = null; });
 }
 
 /** Curated rows for the library's first screen, built from what the packs contain. */

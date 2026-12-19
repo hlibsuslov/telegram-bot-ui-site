@@ -2,7 +2,7 @@
 // (src/app/api/emoji-*) and the MCP tools (lib/emoji-mcp.ts) return these objects as they are, so
 // the same input gives the same answer either way. Rate limits stay with each door.
 import "server-only";
-import { getLibrary } from "./emoji-library";
+import { sharedLibrary } from "./emoji-library";
 import { emojiPackPath, telegramPackUrl } from "./emoji-links";
 import { parseIds, resolvePack, resolveSets } from "./emoji-pack";
 import { listedPackName } from "./emoji-pack-list";
@@ -14,7 +14,7 @@ export async function searchAnswer(rawQuery: string, pack?: string) {
   const q = rawQuery.slice(0, 160);
   // An empty query answers at once: it must not wake the whole catalog up.
   if (!q.trim()) return { ok: true as const, ...catalogVersion, ...search({ packs: [], emoji: [], revision: "" }, "") };
-  const library = await getLibrary();
+  const library = await sharedLibrary();
   const result = search(library.source, q, { pack, limit: pack ? 200 : 60 });
   return {
     ok: true as const,

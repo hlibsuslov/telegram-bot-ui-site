@@ -8,7 +8,7 @@ import type { CallToolResult, ToolAnnotations } from "@modelcontextprotocol/sdk/
 import { z } from "zod";
 import { MCP_RESPONSE_MAX, RATE_LIMITS, RATE_WINDOW_SECONDS } from "./emoji-api-contract";
 import { byIdAnswer, facetsAnswer, packAnswer, searchAnswer } from "./emoji-answers";
-import { getLibrary } from "./emoji-library";
+import { sharedLibrary } from "./emoji-library";
 import { EMOJI_EXPORT_PATH } from "./emoji-links";
 import { allow, errorResponse, IDS_MAX, ResolverError } from "./emoji-pack";
 import { PACK_NAME } from "./emoji-pack-list";
@@ -174,7 +174,7 @@ export function emojiMcpServer(client: string, { messages = 1, reserve = 0 } = {
     }).strict(),
     annotations: CATALOG,
   }, (args) => run(client, "facets", async () => {
-    const { source } = await getLibrary();
+    const { source } = await sharedLibrary();
     return pickFamily(source, {
       slots: [...new Set(args.slots)], brief: briefOf(args), require: args.require, motion: args.motion ?? "static",
       theme: args.theme ?? "both", top: args.top ?? 6,
